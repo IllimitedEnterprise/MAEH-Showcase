@@ -31,6 +31,12 @@ Leading: **M9-C-D.CHERRY** (score 51.4). Not a crown until the period closes.
 | - | [M9-P-SINGLE](accounts/M9-P-SINGLE.md) | 53.37 | 7 | +90.12 | 0.18% |
 | - | [M9-Y-SINGLE](accounts/M9-Y-SINGLE.md) | 54.34 | 6 | +493.58 | 0.987% |
 | - | [M9-S-B](accounts/M9-S-B.md) | 45.08 | 5 | -4710.93 | -9.422% |
+| - | [IX-AUDJPY-SINGLE](accounts/IX-AUDJPY-SINGLE.md) | - | 0 | 0.00 | - |
+| - | [IX-EURUSD-SINGLE](accounts/IX-EURUSD-SINGLE.md) | - | 0 | 0.00 | - |
+| - | [IX-GBP-DOUBLE](accounts/IX-GBP-DOUBLE.md) | - | 0 | 0.00 | - |
+| - | [IX-GBPUSD-SINGLE](accounts/IX-GBPUSD-SINGLE.md) | - | 0 | 0.00 | - |
+| - | [IX-JPY-DOUBLE](accounts/IX-JPY-DOUBLE.md) | - | 0 | 0.00 | - |
+| - | [IX-JPY-SINGLE](accounts/IX-JPY-SINGLE.md) | - | 0 | 0.00 | - |
 
 ## Month 2026-10 (leading, through 2026-10-23)
 
@@ -46,6 +52,12 @@ Leading: **M9-C-D.CHERRY** (score 53.99). Not a crown until the period closes.
 | - | [M9-P-SINGLE](accounts/M9-P-SINGLE.md) | 51.26 | 7 | +90.12 | 0.18% |
 | - | [M9-Y-SINGLE](accounts/M9-Y-SINGLE.md) | 51.51 | 6 | +493.58 | 0.987% |
 | - | [M9-S-B](accounts/M9-S-B.md) | 48.7 | 5 | -4710.93 | -9.422% |
+| - | [IX-AUDJPY-SINGLE](accounts/IX-AUDJPY-SINGLE.md) | - | 0 | 0.00 | - |
+| - | [IX-EURUSD-SINGLE](accounts/IX-EURUSD-SINGLE.md) | - | 0 | 0.00 | - |
+| - | [IX-GBP-DOUBLE](accounts/IX-GBP-DOUBLE.md) | - | 0 | 0.00 | - |
+| - | [IX-GBPUSD-SINGLE](accounts/IX-GBPUSD-SINGLE.md) | - | 0 | 0.00 | - |
+| - | [IX-JPY-DOUBLE](accounts/IX-JPY-DOUBLE.md) | - | 0 | 0.00 | - |
+| - | [IX-JPY-SINGLE](accounts/IX-JPY-SINGLE.md) | - | 0 | 0.00 | - |
 
 ## All-time crowns
 
@@ -56,6 +68,12 @@ Leading: **M9-C-D.CHERRY** (score 53.99). Not a crown until the period closes.
 | [M9-B-CHERRY](accounts/M9-B-CHERRY.md) | 1 | 0 | 0 | 1 | 0 | 1 |
 | [M9-B-D.CHERRY](accounts/M9-B-D.CHERRY.md) | 1 | 0 | 0 | 1 | 0 | 1 |
 | [M9-L-Mix](accounts/M9-L-Mix.md) | 1 | 0 | 0 | 1 | 1 | 1 |
+| [IX-AUDJPY-SINGLE](accounts/IX-AUDJPY-SINGLE.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| [IX-EURUSD-SINGLE](accounts/IX-EURUSD-SINGLE.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| [IX-GBP-DOUBLE](accounts/IX-GBP-DOUBLE.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| [IX-GBPUSD-SINGLE](accounts/IX-GBPUSD-SINGLE.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| [IX-JPY-DOUBLE](accounts/IX-JPY-DOUBLE.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| [IX-JPY-SINGLE](accounts/IX-JPY-SINGLE.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [M9-P-SINGLE](accounts/M9-P-SINGLE.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [M9-S-B](accounts/M9-S-B.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [M9-Y-SINGLE](accounts/M9-Y-SINGLE.md) | 0 | 0 | 0 | 0 | 0 | 0 |

@@ -22,7 +22,7 @@ export function loadModel(root, { seasonStart, zone, allow, rulesFor }) {
     const files = readDayFiles(frozen.dir);
     const accounts = {};
     for (const [key, status] of Object.entries(frozen.manifest.accounts)) {
-      if (status === "prefunding") {
+      if (status === "prefunding" || status === "ended") {
         accounts[key] = { status, summary: null, trades: [], hours: null };
         continue;
       }
@@ -151,6 +151,10 @@ function accountReport({ model, allow, all }) {
     const row = day.stars.rows.find((entry) => entry.key === allow.key) ?? null;
     if (!account || account.status === "prefunding") {
       form.push({ date: day.date, status: "prefunding", n: 0, net: null, score: null, rank: null, crowned: false });
+      return;
+    }
+    if (account.status === "ended") {
+      form.push({ date: day.date, status: "ended", n: 0, net: null, score: null, rank: null, crowned: false });
       return;
     }
     days += 1;
@@ -290,7 +294,9 @@ export function buildDerived(model) {
     tip: tip ? { seq: tip.seq, date: tip.date, sha256: tip.sha256 } : null,
     days: model.days.map((day) => ({ date: day.date, seq: day.seq, kind: day.kind, status: day.status, sha256: day.sha256, n: day.desk.n, net: day.desk.net, crown: day.stars.crown?.key ?? null })),
     gaps,
-    accounts: model.allow.map((allow) => ({ key: allow.key, label: allow.label, fundedDate: allow.fundedDate })),
+    accounts: model.allow.map((allow) => (allow.endedDate
+      ? { key: allow.key, label: allow.label, fundedDate: allow.fundedDate, endedDate: allow.endedDate }
+      : { key: allow.key, label: allow.label, fundedDate: allow.fundedDate })),
   })));
 
   const running = Object.fromEntries(model.allow.map((allow) => [allow.key, 0]));
@@ -302,6 +308,10 @@ export function buildDerived(model) {
       const account = day.accounts[allow.key];
       if (!account || account.status === "prefunding") {
         accounts[allow.key] = { status: "prefunding", n: 0, net: null, cum: null };
+        continue;
+      }
+      if (account.status === "ended") {
+        accounts[allow.key] = { status: "ended", n: 0, net: null, cum: fromCents(running[allow.key]) };
         continue;
       }
       running[allow.key] += toCents(account.summary.net);

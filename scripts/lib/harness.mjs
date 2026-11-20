@@ -8,6 +8,10 @@
  * The harness never cuts days: `days` is a rolling window ending now, so a read for
  * yesterday is `days=2`, and the local day is cut from each close's own time. */
 
+import { existsSync, readFileSync } from "node:fs";
+import { homedir } from "node:os";
+import { join } from "node:path";
+
 import { toCents } from "./canonical.mjs";
 
 export class HarnessError extends Error {
@@ -21,10 +25,35 @@ export class HarnessError extends Error {
 }
 
 const LOOPBACK = new Set(["127.0.0.1", "localhost", "[::1]"]);
+const TOKEN = /^[0-9a-f]{64}$/;
 const RETRY_STATUSES = new Set([409, 502, 503, 504]);
 const TRADE_LIMIT = 500; // the harness keeps only the newest 500 closes in a progress read
 const finite = (value) => typeof value === "number" && Number.isFinite(value);
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/* The harness's local launch token, read from the file the harness publishes beside the machine's
+ * own state (the same one its own tooling reads). `MAEH_HARNESS_TOKEN` or `MAEH_HARNESS_TOKEN_FILE`
+ * override it; `token: null` turns it off. It is never logged and never published. */
+export function resolveControlToken(port, {
+  env = process.env, platform = process.platform, exists = existsSync, readFile = readFileSync,
+} = {}) {
+  const direct = env.MAEH_HARNESS_TOKEN;
+  if (direct && TOKEN.test(direct)) return direct;
+  const candidates = [];
+  if (env.MAEH_HARNESS_TOKEN_FILE) candidates.push(env.MAEH_HARNESS_TOKEN_FILE);
+  const root = platform === "win32"
+    ? (env.LOCALAPPDATA || join(homedir(), "AppData", "Local"))
+    : (env.XDG_STATE_HOME || join(homedir(), ".local", "state"));
+  candidates.push(join(root, "Melany", "control-tokens", `${port}.token`));
+  for (const path of candidates) {
+    if (!exists(path)) continue;
+    try {
+      const token = readFile(path, "utf8").trim();
+      if (TOKEN.test(token)) return token;
+    } catch { /* an unreadable token is the same as no token */ }
+  }
+  return null;
+}
 
 export function createHarness({
   baseUrl,
@@ -33,9 +62,14 @@ export function createHarness({
   retryDelaysMs = [20_000, 60_000, 120_000],
   sleep = wait,
   log = () => {},
+  token,
 } = {}) {
   const base = new URL(baseUrl);
   if (!LOOPBACK.has(base.hostname)) throw new HarnessError(`refusing a non-loopback harness host: ${base.hostname}`);
+  const authorization = token === undefined ? resolveControlToken(base.port) : token;
+  const headers = authorization
+    ? { accept: "application/json", authorization: `Bearer ${authorization}` }
+    : { accept: "application/json" };
 
   async function once(pathname, params) {
     const url = new URL(pathname, base);
@@ -43,7 +77,7 @@ export function createHarness({
     let response;
     try {
       response = await fetchImpl(url, {
-        method: "GET", headers: { accept: "application/json" }, redirect: "error", signal: AbortSignal.timeout(timeoutMs),
+        method: "GET", headers, redirect: "error", signal: AbortSignal.timeout(timeoutMs),
       });
     } catch (error) {
       const timedOut = error?.name === "TimeoutError" || error?.name === "AbortError";

@@ -55,7 +55,7 @@ test("the landing page draws, for every range and with a line isolated", async (
   const { markup } = await draw("#/", { isolated: "M9-S-B" });
   audit("#/ (isolated)", markup);
   assert.match(markup, /aria-pressed="true"/);
-  assert.equal((markup.match(/data-action="isolate"/g) ?? []).length, 8);
+  assert.equal((markup.match(/data-action="isolate"/g) ?? []).length, accountKeys(core).length);
 });
 
 test("the landing page tells the truth about the season", async () => {
@@ -63,7 +63,8 @@ test("the landing page tells the truth about the season", async () => {
   assert.match(markup, /The desk so far/);
   assert.match(markup, /Star of the day/);
   assert.match(markup, /M9-L-Mix/);
-  assert.equal((markup.match(/class="acct ent-\d"/g) ?? []).length, 8, "one card per account, each in its own colour");
+  assert.equal((markup.match(/class="acct /g) ?? []).length, accountKeys(core).length, "one card per account");
+  assert.equal((markup.match(/class="acct ent-\d"/g) ?? []).length, 8, "the first eight accounts wear the palette");
   assert.equal((markup.match(/class="day-tile /g) ?? []).length, 14);
 });
 

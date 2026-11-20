@@ -10,6 +10,42 @@
         "cum": -1272.26
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 5,
@@ -68,6 +104,42 @@
         "cum": -4373.87
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 41,
@@ -126,6 +198,42 @@
         "cum": -8534.12
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 66,
@@ -184,6 +292,42 @@
         "cum": -8534.12
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "quiet",
           "n": 0,
@@ -242,6 +386,42 @@
         "cum": -8105.04
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 2,
@@ -300,6 +480,42 @@
         "cum": -8432.8
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 52,
@@ -358,6 +574,42 @@
         "cum": -6646.12
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 39,
@@ -416,6 +668,42 @@
         "cum": -7238.73
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 71,
@@ -474,6 +762,42 @@
         "cum": 145.89
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 96,
@@ -532,6 +856,42 @@
         "cum": 4290.95
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 96,
@@ -590,6 +950,42 @@
         "cum": 4290.95
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "quiet",
           "n": 0,
@@ -648,6 +1044,42 @@
         "cum": 3394.34
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 4,
@@ -706,6 +1138,42 @@
         "cum": -1125.97
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 58,
@@ -764,6 +1232,42 @@
         "cum": -3039.89
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 76,
@@ -822,6 +1326,42 @@
         "cum": -6124.64
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 41,
@@ -880,6 +1420,42 @@
         "cum": 2048.94
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 61,
@@ -938,6 +1514,42 @@
         "cum": -10668.39
       },
       "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
         "M9-B-CHERRY": {
           "status": "ok",
           "n": 63,

@@ -97,6 +97,48 @@
         "net": -5128.88
       },
       {
+        "key": "IX-AUDJPY-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "IX-EURUSD-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "IX-GBP-DOUBLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "IX-GBPUSD-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "IX-JPY-DOUBLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "IX-JPY-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
         "key": "M9-L-Mix",
         "rank": null,
         "score": null,
@@ -167,6 +209,48 @@
         "net": -3276.1
       },
       {
+        "key": "IX-AUDJPY-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "IX-EURUSD-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "IX-GBP-DOUBLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "IX-GBPUSD-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "IX-JPY-DOUBLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "IX-JPY-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
         "key": "M9-L-Mix",
         "rank": null,
         "score": null,
@@ -229,6 +313,48 @@
       "key": "M9-B-D.CHERRY",
       "points": 1,
       "day": 1,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "points": 0,
+      "day": 0,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "points": 0,
+      "day": 0,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "IX-GBP-DOUBLE",
+      "points": 0,
+      "day": 0,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "points": 0,
+      "day": 0,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "points": 0,
+      "day": 0,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "IX-JPY-SINGLE",
+      "points": 0,
+      "day": 0,
       "week": 0,
       "month": 0
     },

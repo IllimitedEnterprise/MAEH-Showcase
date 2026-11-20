@@ -230,6 +230,90 @@
       }
     },
     {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "label": "IX-EURUSD-SINGLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
       "key": "M9-P-SINGLE",
       "label": "M9-P-SINGLE",
       "day": 0,

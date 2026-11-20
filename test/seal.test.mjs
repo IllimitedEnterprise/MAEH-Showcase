@@ -40,6 +40,21 @@ test("a sealed day lands in results/YYYY/MM/DATE with a manifest that lists ever
   } finally { cleanup(); }
 });
 
+test("a day with an account that has ended verifies, and the account has no folder", () => {
+  const { root, cleanup } = scratch();
+  try {
+    const gone = { key: "Gone", label: "Gone", fundedDate: "2026-10-01", endedDate: "2026-10-20", order: 3 };
+    const window = dayWindow("2026-10-22", ZONE);
+    const accounts = [...ALLOW, gone].map((allow) => ({ allow, capture: capture([]), gate: null }));
+    const rendered = renderDay({ date: "2026-10-22", window, kind: "nightly", accounts, rules: RULES });
+    sealDay({ root, date: "2026-10-22", rendered, kind: "nightly", capturedAtSec: window.endSec + 4000, zone: ZONE, window, rules: RULES });
+    assert.deepEqual(errors(root), []);
+    const manifest = JSON.parse(read(root, "2026-10-22", "day.json"));
+    assert.equal(manifest.accounts.Gone, "ended");
+    assert.equal(existsSync(join(dayPath(root, "2026-10-22"), "accounts", "Gone")), false);
+  } finally { cleanup(); }
+});
+
 test("days chain by sequence: each manifest holds the hash of the one before", () => {
   const { root, cleanup } = scratch();
   try {

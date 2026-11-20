@@ -286,7 +286,7 @@ export async function runNightly(options) {
       return undo("refusing to commit a change to a frozen file");
     }
     const kinds = [...new Set(sealed.map((entry) => entry.kind))].join("/");
-    const accounts = sealed.flatMap((entry) => entry.result.rendered.days).filter((day) => day.status !== "prefunding");
+    const accounts = sealed.flatMap((entry) => entry.result.rendered.days).filter((day) => day.status !== "prefunding" && day.status !== "ended");
     const clean_ = accounts.filter((day) => day.status === "ok" || day.status === "quiet").length;
     let message = `freeze: ${frozen.join(", ")} (${kinds}, ${clean_}/${accounts.length} account-days clean)\n`;
     if (argv.acceptPartial && argv.reason) {

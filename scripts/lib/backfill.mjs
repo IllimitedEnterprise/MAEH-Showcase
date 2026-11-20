@@ -122,7 +122,7 @@ export async function backfill({ ctx, surveyed, dates, nowSec, log = () => {} })
     const window = dayWindow(date, ctx.season.zone);
     const captures = [];
     for (const allow of ctx.allow) {
-      if (date < allow.fundedDate) { captures.push({ allow, capture: null, gate: null }); continue; }
+      if (date < allow.fundedDate || (allow.endedDate && date > allow.endedDate)) { captures.push({ allow, capture: null, gate: null }); continue; }
       const account = surveyed.find((entry) => entry.label === allow.label);
       if (!account) throw new Error(`${allow.label} was not surveyed`);
       const capture = await captureAccount({

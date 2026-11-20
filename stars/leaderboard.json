@@ -317,6 +317,108 @@
           "win": 0.25,
           "cred": 0.111
         }
+      },
+      {
+        "key": "IX-AUDJPY-SINGLE",
+        "label": "IX-AUDJPY-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-EURUSD-SINGLE",
+        "label": "IX-EURUSD-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-GBP-DOUBLE",
+        "label": "IX-GBP-DOUBLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-GBPUSD-SINGLE",
+        "label": "IX-GBPUSD-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-JPY-DOUBLE",
+        "label": "IX-JPY-DOUBLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-JPY-SINGLE",
+        "label": "IX-JPY-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
       }
     ],
     "leader": {
@@ -494,6 +596,108 @@
           "win": 0.25,
           "cred": 0.04
         }
+      },
+      {
+        "key": "IX-AUDJPY-SINGLE",
+        "label": "IX-AUDJPY-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 30 closes, has 0",
+          "needs 5 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-EURUSD-SINGLE",
+        "label": "IX-EURUSD-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 30 closes, has 0",
+          "needs 5 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-GBP-DOUBLE",
+        "label": "IX-GBP-DOUBLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 30 closes, has 0",
+          "needs 5 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-GBPUSD-SINGLE",
+        "label": "IX-GBPUSD-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 30 closes, has 0",
+          "needs 5 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-JPY-DOUBLE",
+        "label": "IX-JPY-DOUBLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 30 closes, has 0",
+          "needs 5 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-JPY-SINGLE",
+        "label": "IX-JPY-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "joined after the period began",
+          "no funding record to score against",
+          "needs 30 closes, has 0",
+          "needs 5 active days, has 0"
+        ],
+        "comp": null
       }
     ],
     "leader": {
@@ -573,6 +777,90 @@
         "best": 1,
         "bestFrom": "2026-10-22",
         "bestTo": "2026-10-22"
+      }
+    },
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "label": "IX-EURUSD-SINGLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
+      }
+    },
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "day": 0,
+      "week": 0,
+      "month": 0,
+      "points": 0,
+      "streak": {
+        "cur": 0,
+        "best": 0,
+        "bestFrom": null,
+        "bestTo": null
       }
     },
     {

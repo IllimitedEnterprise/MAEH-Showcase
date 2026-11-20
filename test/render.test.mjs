@@ -29,6 +29,20 @@ test("statuses: ok with closes, quiet without, prefunding before the funding dat
   assert.ok(!keys.some((path) => path.startsWith("accounts/Late/")), "an unfunded account has no folder");
 });
 
+test("an account past its ended date is ended: no folder, no desk row, no standing", () => {
+  const gone = { key: "Gone", label: "Gone", fundedDate: "2026-10-01", endedDate: "2026-10-20", order: 3 };
+  const accounts = [...ALLOW, gone].map((allow) => ({ allow, capture: capture([]), gate: null }));
+  const rendered = renderDay({ date: DATE, window, kind: "nightly", accounts, rules: RULES });
+  assert.equal(rendered.accountStatuses.Gone, "ended");
+  assert.ok(![...rendered.files.keys()].some((path) => path.startsWith("accounts/Gone/")), "an ended account has no folder");
+  const desk = json(rendered, "desk.json");
+  assert.equal(desk.accounts.ended, 1);
+  assert.equal(desk.n, 0);
+  assert.equal(desk.perAccount.some((row) => row.key === "Gone"), false);
+  assert.equal(json(rendered, "stars.json").rows.some((row) => row.key === "Gone"), false);
+  assert.match(rendered.files.get("README.md"), /Gone \| no longer trading/);
+});
+
 test("an account's summary carries the harness-identical figures", () => {
   const summary = json(render({ Alpha: [[1, 1, 10_000], [2, 2, 20_000], [3, 3, -5_000], [4, 4, 30_000]] }), "accounts/Alpha/summary.json");
   assert.equal(summary.n, 4);
@@ -135,7 +149,7 @@ test("the desk adds the accounts up, and its hours add up to its closes", () => 
   assert.equal(desk.net, 85);
   assert.deepEqual(desk.best, { key: "Alpha", net: 80 });
   assert.deepEqual(desk.worst, { key: "Beta", net: 5 });
-  assert.deepEqual(desk.accounts, { ok: 2, quiet: 0, partial: 0, unverified: 0, prefunding: 1 });
+  assert.deepEqual(desk.accounts, { ok: 2, quiet: 0, partial: 0, unverified: 0, prefunding: 1, ended: 0 });
   const buckets = desk.hours.buckets.reduce((total, bucket) => total + bucket.n, 0);
   assert.equal(buckets + desk.hours.earlier + desk.hours.unknown, desk.hours.total);
   assert.equal(desk.hours.total, 3);

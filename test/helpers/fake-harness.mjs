@@ -32,7 +32,7 @@ export async function startFakeHarness(scenario = {}) {
 
   const server = createServer(async (request, response) => {
     const url = new URL(request.url, "http://127.0.0.1");
-    calls.push({ method: request.method, path: url.pathname, query: Object.fromEntries(url.searchParams) });
+    calls.push({ method: request.method, path: url.pathname, query: Object.fromEntries(url.searchParams), authorization: request.headers.authorization ?? null });
     if (request.method !== "GET") return json(response, 404, { error: { code: "NOT_FOUND" } });
 
     if (url.pathname === "/healthz") return json(response, 200, { ok: scenario.health !== false, service: "fake", version: "0", phase: "x", mt5: "unchecked" });

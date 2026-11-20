@@ -40,7 +40,17 @@ export function loadAccounts(root) {
     if (seen.has(entry.key)) fail(`account key "${entry.key}" is used twice`);
     seen.add(entry.key);
     parseDate(entry.fundedDate);
-    return { label: entry.label, key: entry.key, fundedDate: entry.fundedDate, order };
+    /* An account that is no longer on the harness: days after this date are sealed as `ended`
+     * rather than read. Optional, and never before the funding date. */
+    let endedDate = null;
+    if (entry.endedDate !== undefined) {
+      if (entry.endedDate !== null) {
+        parseDate(entry.endedDate);
+        if (entry.endedDate < entry.fundedDate) fail(`account "${entry.key}" ends before it was funded`);
+        endedDate = entry.endedDate;
+      }
+    }
+    return { label: entry.label, key: entry.key, fundedDate: entry.fundedDate, endedDate, order };
   });
 }
 

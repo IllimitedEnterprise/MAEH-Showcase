@@ -128,7 +128,7 @@ export function checkDay({ date, files, rules }) {
     if (hours.buckets.length !== Math.ceil(manifest.window.hours)) add("error", `accounts/${key}/hours.json`, `${hours.buckets.length} buckets for a ${manifest.window.hours} hour day`);
   }
   for (const [key, status] of Object.entries(manifest.accounts)) {
-    if (status !== "prefunding" && !keys.includes(key)) add("error", `accounts/${key}`, "listed in the manifest but has no folder");
+    if (status !== "prefunding" && status !== "ended" && !keys.includes(key)) add("error", `accounts/${key}`, "listed in the manifest but has no folder");
   }
 
   /* 4. the desk and the standings re-derive from the summaries */

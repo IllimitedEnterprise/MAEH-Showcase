@@ -1,7 +1,7 @@
 **(Warning: Uptime was rather faulty, a lot of wrong things weren't right one too many times.. Working on it. -T. )**
 # MAEH Showcase
 
-**Eight demo trading accounts. Every night at 01:00 the previous day's results are checked and frozen
+**Fourteen demo trading accounts — six on the desk today, eight ended. Every night at 01:00 the previous day's results are checked and frozen
 into plain files, ranked with Star crowns, and published as a dashboard anyone can verify.**
 
 [![CI](https://github.com/IllimitedEnterprise/MAEH-Showcase/actions/workflows/ci.yml/badge.svg)](https://github.com/IllimitedEnterprise/MAEH-Showcase/actions/workflows/ci.yml)

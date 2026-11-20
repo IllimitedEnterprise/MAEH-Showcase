@@ -102,4 +102,4 @@ export function periodLabel(kind, period) {
 export const ordinal = (n) => `${n}${["th", "st", "nd", "rd"][(n % 100 >> 3) ^ 1 && n % 10 < 4 ? n % 10 : 0]}`;
 
 export const KIND_LABEL = { nightly: "Frozen overnight", catchup: "Caught up", backfilled: "Backfilled" };
-export const STATUS_LABEL = { complete: "Complete", partial: "Partial", ok: "OK", quiet: "No trades", unverified: "Unverified", prefunding: "Not funded yet" };
+export const STATUS_LABEL = { complete: "Complete", partial: "Partial", ok: "OK", quiet: "No trades", unverified: "Unverified", prefunding: "Not funded yet", ended: "Ended" };

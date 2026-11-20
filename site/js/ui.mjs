@@ -24,7 +24,7 @@ export function badge(text, kind = "neutral", { icon: name = null, title = null 
   return html`<span class="badge badge-${kind}"${title ? html` title="${title}"` : ""}>${name ? icon(name) : ""}<span>${text}</span></span>`;
 }
 
-const STATUS_KIND = { complete: "ok", ok: "ok", partial: "warn", unverified: "warn", quiet: "neutral", prefunding: "neutral" };
+const STATUS_KIND = { complete: "ok", ok: "ok", partial: "warn", unverified: "warn", quiet: "neutral", prefunding: "neutral", ended: "neutral" };
 const STATUS_ICON = { complete: "check", ok: "check", partial: "warn", unverified: "warn" };
 export const statusBadge = (status) => badge(STATUS_LABEL[status] ?? status, STATUS_KIND[status] ?? "neutral", { icon: STATUS_ICON[status] ?? null });
 

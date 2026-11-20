@@ -24,7 +24,9 @@ The days are set in `config/season.json` (`healthWakeDays`).
       Check: `hermes cron status` says "Gateway is running". Without the gateway nothing fires.
 - [ ] The PC is awake at 01:00 (no sleep or hibernate, or a wake timer). Hermes cannot wake it.
 - [ ] `gh auth status` shows you logged in as `IllimitedEnterprise`. The nightly push uses it.
-- [ ] The MAEH harness runs on this machine at 01:00 (it is read, never controlled).
+- [ ] The MAEH harness runs on this machine at 01:00 (it is read, never controlled), and its local
+      launch token is where the read-only client expects it: `%LOCALAPPDATA%\Melany\control-tokens\<port>.token`.
+      The harness publishes that file itself; the client sends it as a bearer token and never prints it.
 - [ ] The private settings file exists: `%LOCALAPPDATA%\MAEH-Showcase\config.json`
 
       ```json

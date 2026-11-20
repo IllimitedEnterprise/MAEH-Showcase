@@ -2,44 +2,82 @@
   "schema": 1,
   "accounts": [
     {
+      "label": "IX-JPY-SINGLE",
+      "key": "IX-JPY-SINGLE",
+      "fundedDate": "2026-10-21"
+    },
+    {
+      "label": "IX-EURUSD-SINGLE",
+      "key": "IX-EURUSD-SINGLE",
+      "fundedDate": "2026-11-02"
+    },
+    {
+      "label": "IX-GBP-DOUBLE",
+      "key": "IX-GBP-DOUBLE",
+      "fundedDate": "2026-11-02"
+    },
+    {
+      "label": "IX-JPY-DOUBLE",
+      "key": "IX-JPY-DOUBLE",
+      "fundedDate": "2026-11-02"
+    },
+    {
+      "label": "IX-GBPUSD-SINGLE",
+      "key": "IX-GBPUSD-SINGLE",
+      "fundedDate": "2026-10-21"
+    },
+    {
+      "label": "IX-AUDJPY-SINGLE",
+      "key": "IX-AUDJPY-SINGLE",
+      "fundedDate": "2026-11-02"
+    },
+    {
       "label": "M9-B-CHERRY",
       "key": "M9-B-CHERRY",
-      "fundedDate": "2026-10-07"
+      "fundedDate": "2026-10-07",
+      "endedDate": "2026-10-23"
     },
     {
       "label": "M9-C-CHERRY",
       "key": "M9-C-CHERRY",
-      "fundedDate": "2026-10-07"
+      "fundedDate": "2026-10-07",
+      "endedDate": "2026-10-23"
     },
     {
       "label": "M9-B-D.CHERRY",
       "key": "M9-B-D.CHERRY",
-      "fundedDate": "2026-10-07"
+      "fundedDate": "2026-10-07",
+      "endedDate": "2026-10-23"
     },
     {
       "label": "M9-C-D.CHERRY",
       "key": "M9-C-D.CHERRY",
-      "fundedDate": "2026-10-07"
+      "fundedDate": "2026-10-07",
+      "endedDate": "2026-10-23"
     },
     {
       "label": "M9-L-Mix",
       "key": "M9-L-Mix",
-      "fundedDate": "2026-10-21"
+      "fundedDate": "2026-10-21",
+      "endedDate": "2026-10-23"
     },
     {
       "label": "M9-P-SINGLE",
       "key": "M9-P-SINGLE",
-      "fundedDate": "2026-10-21"
+      "fundedDate": "2026-10-21",
+      "endedDate": "2026-10-23"
     },
     {
       "label": "M9-S-B",
       "key": "M9-S-B",
-      "fundedDate": "2026-10-21"
+      "fundedDate": "2026-10-21",
+      "endedDate": "2026-10-23"
     },
     {
       "label": "M9-Y-SINGLE",
       "key": "M9-Y-SINGLE",
-      "fundedDate": "2026-10-21"
+      "fundedDate": "2026-10-21",
+      "endedDate": "2026-10-23"
     }
   ]
 }

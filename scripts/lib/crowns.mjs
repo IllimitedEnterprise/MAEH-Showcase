@@ -50,7 +50,7 @@ export function evaluateDays({ kind, days, periodStart, model }) {
     });
     return {
       key: allow.key, label: allow.label, fundedDate: allow.fundedDate, fundingCents, stats: stats(closes), activeDays,
-      statuses: statuses.filter((status) => status !== "prefunding"),
+      statuses: statuses.filter((status) => status !== "prefunding" && status !== "ended"),
     };
   });
   return evaluatePeriod({ kind, periodStart, rows }, rules);

@@ -82,6 +82,7 @@ or skipped hour is shown as it happened.
 | `partial` | the balance chain did not close, or the ledger was torn |
 | `unverified` | backfilled from a ledger that did not reconcile with the account balance |
 | `prefunding` | the account was not yet funded on that date |
+| `ended` | the account is no longer on the harness; days after its `endedDate` are sealed without a folder, and the account keeps its history |
 
 How a day was frozen is its **kind**: `nightly` (the night after), `catchup` (frozen later because a
 night was missed) or `backfilled`.
@@ -188,8 +189,7 @@ order. The derived files are rebuilt twice per run and must be byte-identical; `
 
 ## 9. Limits to keep in mind
 
-- These are demo accounts over a short season; sixteen days is a small sample, and a single big day moves
-  every figure.
+- These are demo accounts over a short season; a small sample, and a single big day moves every figure.
 - The composite score is a judgement: its weights and constants are a choice, published and versioned,
   not a measure of skill or safety.
 - The trading terminal's deal cache is not a complete record, which is why the balance chain and the

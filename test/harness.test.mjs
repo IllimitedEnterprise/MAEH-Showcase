@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
-  HarnessError, createHarness, isRefreshBusy, normalizeProgress, preflight, quarterWaitMs,
+  HarnessError, createHarness, isRefreshBusy, normalizeProgress, preflight, quarterWaitMs, resolveControlToken,
 } from "../scripts/lib/harness.mjs";
 import {
   LEAKY_LOGIN, LEAKY_PATH, LEAKY_SERVER, profile, progressPayload, startFakeHarness,
@@ -14,7 +14,7 @@ async function withHarness(scenario, run, options = {}) {
   const sleeps = [];
   const client = createHarness({
     baseUrl: fake.url, timeoutMs: 2_000, retryDelaysMs: [20_000, 60_000, 120_000],
-    sleep: async (ms) => { sleeps.push(ms); }, ...options,
+    sleep: async (ms) => { sleeps.push(ms); }, token: null, ...options,
   });
   try {
     return await run({ client, fake, sleeps });
@@ -22,6 +22,27 @@ async function withHarness(scenario, run, options = {}) {
     await fake.close();
   }
 }
+
+test("the local launch token is sent when one is given, and omitted when it is not", async () => {
+  await withHarness({}, async ({ client, fake }) => {
+    await client.healthz();
+    assert.equal(fake.calls.find((call) => call.path === "/healthz").authorization, `Bearer ${"a".repeat(64)}`);
+  }, { token: "a".repeat(64) });
+  await withHarness({}, async ({ client, fake }) => {
+    await client.healthz();
+    assert.equal(fake.calls.find((call) => call.path === "/healthz").authorization, null);
+  });
+});
+
+test("the control token is read from the environment, then the token file, then the default path", () => {
+  const a = "a".repeat(64); const b = "b".repeat(64); const c = "c".repeat(64);
+  assert.equal(resolveControlToken(8790, { env: { MAEH_HARNESS_TOKEN: a }, platform: "win32", exists: () => false }), a);
+  assert.equal(resolveControlToken(8790, { env: { MAEH_HARNESS_TOKEN_FILE: "f" }, platform: "win32", exists: (p) => p === "f", readFile: () => `${b}\n` }), b);
+  const exists = (p) => p === "C:\\App\\Melany\\control-tokens\\8790.token";
+  assert.equal(resolveControlToken(8790, { env: { LOCALAPPDATA: "C:\\App" }, platform: "win32", exists, readFile: () => c }), c);
+  assert.equal(resolveControlToken(8790, { env: {}, platform: "win32", exists: () => false }), null);
+  assert.equal(resolveControlToken(8790, { env: { MAEH_HARNESS_TOKEN: "not-a-token" }, platform: "win32", exists: () => false }), null);
+});
 
 test("the roster is reduced on arrival: logins, servers and paths never survive", async () => {
   await withHarness({ accounts: [profile("id-1", "Alpha"), profile("id-2", "Beta", { active: false })] }, async ({ client }) => {

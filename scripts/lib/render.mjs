@@ -56,6 +56,7 @@ const extreme = (close) => (close ? { symbol: close.symbol ?? "UNKNOWN", net: mo
 /* One account's day: its status, statistics and every public file of its folder. */
 export function buildAccountDay({ allow, capture, gate = null, date, window, kind }) {
   if (date < allow.fundedDate) return { key: allow.key, label: allow.label, status: "prefunding" };
+  if (allow.endedDate && date > allow.endedDate) return { key: allow.key, label: allow.label, status: "ended" };
 
   const usable = Boolean(capture?.usable);
   const closes = usable ? withResult(capture.closes) : [];
@@ -129,7 +130,7 @@ function summaryMarkdown(summary) {
 }
 
 function deskOf({ date, days }) {
-  const present = days.filter((day) => day.status !== "prefunding");
+  const present = days.filter((day) => day.status !== "prefunding" && day.status !== "ended");
   const sum = (pick) => present.reduce((total, day) => total + pick(day.st), 0);
   const wins = sum((st) => st.wins);
   const losses = sum((st) => st.losses);
@@ -154,7 +155,7 @@ function deskOf({ date, days }) {
 
   return project("desk", {
     schema: 1, date, status,
-    accounts: { ok: count("ok"), quiet: count("quiet"), partial: count("partial"), unverified: count("unverified"), prefunding: count("prefunding") },
+    accounts: { ok: count("ok"), quiet: count("quiet"), partial: count("partial"), unverified: count("unverified"), prefunding: count("prefunding"), ended: count("ended") },
     n: sum((st) => st.n), wins, losses,
     winRatePct: wins + losses ? round((wins / (wins + losses)) * 100, 1) : null,
     net: money(sum((st) => st.netCents)), grossWin: money(grossWin), grossLoss: money(grossLoss),
@@ -167,7 +168,7 @@ function deskOf({ date, days }) {
 }
 
 function starsOf({ date, days, rules }) {
-  const rows = days.filter((day) => day.status !== "prefunding").map((day) => ({
+  const rows = days.filter((day) => day.status !== "prefunding" && day.status !== "ended").map((day) => ({
     key: day.key, label: day.label, fundedDate: day.fundedDate, fundingCents: day.fundingCents,
     stats: day.st, activeDays: day.activeDays, statuses: [day.status],
   }));
@@ -189,7 +190,7 @@ function starsOf({ date, days, rules }) {
 function readme({ date, kind, desk, starsDoc, days }) {
   const lines = [`# ${date}`, ""];
   const clean = desk.accounts.ok + desk.accounts.quiet;
-  const total = days.length - desk.accounts.prefunding;
+  const total = days.length - desk.accounts.prefunding - desk.accounts.ended;
   lines.push(`Status: **${desk.status}** - ${clean} of ${total} accounts read cleanly. Frozen as ${kind}.`, "");
   lines.push(`Desk net **${signed(desk.net)}** over ${count(desk.n, "close")}. Win rate ${percent(desk.winRatePct)}. Profit factor ${desk.profitFactor ?? (desk.grossWin > 0 ? "no losses" : "n/a")}.`, "");
   lines.push(starsDoc.crown
@@ -200,6 +201,10 @@ function readme({ date, kind, desk, starsDoc, days }) {
   for (const day of days) {
     if (day.status === "prefunding") {
       lines.push(`| - | ${day.label} | not funded yet | - | - | - |`);
+      continue;
+    }
+    if (day.status === "ended") {
+      lines.push(`| - | ${day.label} | no longer trading | - | - | - |`);
       continue;
     }
     const row = byKey.get(day.key);

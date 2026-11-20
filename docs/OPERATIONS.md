@@ -133,7 +133,9 @@ edit: the chain exists so that nobody, including the owner, can quietly rewrite 
 ## Changes that are the owner's decision
 
 - **Adding or removing an account:** edit `config/accounts.json` (label, key, funded date). An account the
-  harness reports that is not on the list is reported and left unpublished.
+  harness reports that is not on the list is reported and left unpublished. An account that stops trading
+  is given an `endedDate`; later days are sealed as `ended`, with no folder, and the account keeps its
+  history and its crowns.
 - **Changing how Stars are scored:** add `config/rules.v2.json` and point `config/season.json` at it.
   Existing days keep the rules they were sealed under.
 - **Changing the schedule's days of attention:** `healthWakeDays` in `config/season.json`.

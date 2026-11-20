@@ -25,7 +25,7 @@ Fonts are bundled and licensed: [`site/assets/fonts/FONTS.md`](../site/assets/fo
 | Role | Rule |
 |---|---|
 | **Gain and loss** | a signed figure with a **▲ or ▼** and a true minus (U+2212); green and red only repeat what the sign and arrow already say. Zero is a plain `0.00`; a figure that does not exist is a muted en dash, never coloured, so "no data" cannot look like a win or a loss. |
-| **An account** | each account has one colour from the validated palette, in the order of `config/accounts.json`, and keeps it on every page: the swatch, its card, its line, its columns. Colour follows the account, never its rank. |
+| **An account** | each account has one colour from the validated palette, in the order of `config/accounts.json`, and keeps it on every page: the swatch, its card, its line, its columns. Colour follows the account, never its rank. The palette has eight steps, so accounts after the eighth share the neutral `--ent-x`; every chart keeps a legend and a table twin, so colour is never the only signal. |
 | **The desk** | the whole desk, as opposed to an account, is drawn in ink (lines) or the brand violet (columns), never in an account's colour. |
 | **Gold** | a Star. Always with a crown icon and the word "Star" for assistive technology. |
 | **Heat** | the calendar's squares: green deeper for a bigger gain, red deeper for a bigger loss, a neutral for none. Every cell also prints its figure, so colour is never the only signal. |
@@ -33,7 +33,8 @@ Fonts are bundled and licensed: [`site/assets/fonts/FONTS.md`](../site/assets/fo
 ### The series palette
 
 The eight account colours are the eight categorical steps of the dataviz method, in its fixed order, one
-set per theme, and were run through its validator against the real chart surface:
+set per theme, and were run through its validator against the real chart surface. The palette has eight
+steps; an account beyond the eighth is drawn in the neutral `--ent-x`.
 
 | Mode | Surface | Lightness band | Chroma | Neighbours, colour-blind separation | Neighbours, normal vision | Contrast ≥ 3:1 |
 |---|---|---|---|---|---|---|

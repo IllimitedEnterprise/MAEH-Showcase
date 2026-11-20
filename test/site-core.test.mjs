@@ -120,7 +120,7 @@ test("the real committed data loads, and every account has a report", () => {
   assert.deepEqual(DAYS.slice(0, 16), SEALED_FIRST_SIXTEEN);
   assert.equal(core.index.tip.seq, DAYS.length, "the chain has one link per frozen day");
   assert.equal(core.index.tip.date, LATEST);
-  assert.equal(accountKeys(core).length, 8);
+  assert.ok(accountKeys(core).length >= 8, "the published list is read from the catalogue");
   assert.deepEqual(Object.keys(core.reports).sort(), [...accountKeys(core)].sort());
 });
 
@@ -172,8 +172,9 @@ test("model: totals, series, neighbours and months agree with the files", () => 
   const unfunded = accountSeries(core, "M9-L-Mix");
   assert.equal(unfunded[0].date, "2026-10-21", "no zeros are invented before the account existed");
   assert.equal(dailyBars(core).length, DAYS.length);
-  assert.equal(entitySlot(core, "M9-B-CHERRY"), 1);
-  assert.equal(entityClass(core, "M9-Y-SINGLE"), "ent-8");
+  assert.equal(entitySlot(core, "IX-JPY-SINGLE"), 1);
+  assert.equal(entityClass(core, "IX-AUDJPY-SINGLE"), "ent-6");
+  assert.equal(entityClass(core, "M9-Y-SINGLE"), "ent-x", "an account past the eighth slot is the neutral colour");
   assert.equal(entityClass(core, "nobody"), "ent-x");
   assert.equal(standings(core, "week").kind, "week");
   assert.equal(standings(core, "day").date, LATEST);
@@ -213,10 +214,11 @@ test("curve: several series each wear their own account colour, and an isolated 
   assert.ok(!/is-dim/.test(text));
   assert.ok(!/class="wash"/.test(text), "no wash when several lines overlap");
   const isolated = String(curveChart({ uid, title: "t", description: "d", series, width: 720, isolated: "M9-S-B" }).markup);
-  assert.equal((isolated.match(/is-dim/g) ?? []).length, 7);
+  assert.equal((isolated.match(/is-dim/g) ?? []).length, accountKeys(core).length - 1);
   const tip = String(all.model.at(DAYS.length - 1).tip);
   const values = [...tip.matchAll(/class="tip-value">([^<]+)</g)].map((m) => m[1]);
-  assert.equal(values.length, 8, "one tooltip lists every series at that day");
+  const present = series.filter((line) => line.points.some((point) => point.date === LATEST)).length;
+  assert.equal(values.length, present, "one tooltip lists every series that has a point that day");
   const numbers = values.map((v) => Number(v.replace("−", "-").replace(/,/g, "")));
   assert.deepEqual(numbers, [...numbers].sort((a, b) => b - a), "highest first");
 });

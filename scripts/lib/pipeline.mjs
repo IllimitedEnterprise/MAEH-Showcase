@@ -70,7 +70,7 @@ export async function gatherDay({ ctx, date, nowSec, client = null, roster = nul
   const byLabel = new Map((roster?.accounts ?? []).map((account) => [account.label, account]));
   const captures = [];
   for (const allow of ctx.allow) {
-    if (date < allow.fundedDate) {
+    if (date < allow.fundedDate || (allow.endedDate && date > allow.endedDate)) {
       captures.push({ allow, capture: null, gate: null });
       continue;
     }
