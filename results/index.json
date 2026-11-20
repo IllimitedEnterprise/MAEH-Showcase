@@ -3,9 +3,9 @@
   "zone": "Europe/Berlin",
   "seasonStart": "2026-10-07",
   "tip": {
-    "seq": 17,
-    "date": "2026-10-23",
-    "sha256": "12d9a906c207ebb6df1bdc8e3d5c5b6b7f96c43985a1f8a0626c5e15584343ec"
+    "seq": 44,
+    "date": "2026-11-19",
+    "sha256": "30e50dbbc2a1271aae1535cd83495444fb4480e39387b93b590c4e23809816f5"
   },
   "days": [
     {
@@ -176,6 +176,276 @@
       "sha256": "12d9a906c207ebb6df1bdc8e3d5c5b6b7f96c43985a1f8a0626c5e15584343ec",
       "n": 241,
       "net": -12717.33,
+      "crown": null
+    },
+    {
+      "date": "2026-10-24",
+      "seq": 18,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "143b1b8830b5f2fe7dc90e550a113db2feed7ed2606292369b78a2b06888eb7a",
+      "n": 0,
+      "net": 0,
+      "crown": null
+    },
+    {
+      "date": "2026-10-25",
+      "seq": 19,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "26d3af175a58b6143ac8424275581975fe1cf517a0578e9ecc08dcf28d39dcb5",
+      "n": 0,
+      "net": 0,
+      "crown": null
+    },
+    {
+      "date": "2026-10-26",
+      "seq": 20,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "e1764fe58785dba5865c8582edb26d05752cf194f5828e75afd1d92061eecfdc",
+      "n": 3,
+      "net": 150.69,
+      "crown": null
+    },
+    {
+      "date": "2026-10-27",
+      "seq": 21,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "02278601556582e969b741369a789508cc0c1fac1e91c2a6711e0f5be91824ad",
+      "n": 7,
+      "net": -95.69,
+      "crown": null
+    },
+    {
+      "date": "2026-10-28",
+      "seq": 22,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "c1e3fccdb44e63991d40293963cb1c4f214c582a64f3d1716ccc0081612f5b69",
+      "n": 13,
+      "net": 368.59,
+      "crown": "IX-JPY-SINGLE"
+    },
+    {
+      "date": "2026-10-29",
+      "seq": 23,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "7fb7ffd3755be2f27b2f2bf3a0eec9f87302d8c59245db3919ee93cfe0e57514",
+      "n": 9,
+      "net": -444.24,
+      "crown": "IX-GBPUSD-SINGLE"
+    },
+    {
+      "date": "2026-10-30",
+      "seq": 24,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "9eb39825d7b5e2dea50815324e5b43da9ef13b6c82dd356f17dd7a235fb136e8",
+      "n": 3,
+      "net": 59.81,
+      "crown": null
+    },
+    {
+      "date": "2026-10-31",
+      "seq": 25,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "271ad0cae8dd9aa0b361624792dab47f872a96cd2ea91530d2d04342faac339f",
+      "n": 0,
+      "net": 0,
+      "crown": null
+    },
+    {
+      "date": "2026-11-01",
+      "seq": 26,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "3c66e518ba07591319663f41ad000588f6a98800559befe97ed933f9785f10ac",
+      "n": 0,
+      "net": 0,
+      "crown": null
+    },
+    {
+      "date": "2026-11-02",
+      "seq": 27,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "32713f0a2c9e02aea729be53b371723913727765a759e54297e94d638626abd9",
+      "n": 8,
+      "net": 417.76,
+      "crown": "IX-JPY-SINGLE"
+    },
+    {
+      "date": "2026-11-03",
+      "seq": 28,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "ecaccd884ed4d80a784efa0f66fb9cc121735b0aa34f4c29a7ecdde8830a595c",
+      "n": 1,
+      "net": 28.68,
+      "crown": null
+    },
+    {
+      "date": "2026-11-04",
+      "seq": 29,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "7da01c9dbc7b8dfdf6d2a8f79ba51b630f95cfdb098c1ff2d623af93ec0dfa05",
+      "n": 2,
+      "net": 193.47,
+      "crown": null
+    },
+    {
+      "date": "2026-11-05",
+      "seq": 30,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "446d91958ff1dee9d96437976a5d10d00f1ff4506f7b05ff787b8b68a44ad94c",
+      "n": 10,
+      "net": -57.55,
+      "crown": "IX-JPY-SINGLE"
+    },
+    {
+      "date": "2026-11-06",
+      "seq": 31,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "841af8df50248f271ba57fceef56618c94d7fc34ada891b5264c8fd1fb6eac22",
+      "n": 5,
+      "net": 436.95,
+      "crown": "IX-GBPUSD-SINGLE"
+    },
+    {
+      "date": "2026-11-07",
+      "seq": 32,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "14036a803233ef5660ebb5b4efd4239de7674c18e02ec1182bc287e754f97a6d",
+      "n": 0,
+      "net": 0,
+      "crown": null
+    },
+    {
+      "date": "2026-11-08",
+      "seq": 33,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "5c1d8b296177867a0b31350f22b2d12ca1434c88e8fa3f6909552aead69709e1",
+      "n": 0,
+      "net": 0,
+      "crown": null
+    },
+    {
+      "date": "2026-11-09",
+      "seq": 34,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "5997d7c77710dece5801cefc5b3670b996d2f57d603c6b90785f8d821072e683",
+      "n": 25,
+      "net": 377.03,
+      "crown": "IX-JPY-DOUBLE"
+    },
+    {
+      "date": "2026-11-10",
+      "seq": 35,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "2b9fee839c581c59bad5c1adaf403effe329ad54673597e1ac3db2b7857fba99",
+      "n": 35,
+      "net": 1909.97,
+      "crown": "IX-GBP-DOUBLE"
+    },
+    {
+      "date": "2026-11-11",
+      "seq": 36,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "cf05a9415c2eba4fd7c41337d32075115b0f77e80f1e0a4f4e962c6dc3c5dd90",
+      "n": 34,
+      "net": 717.84,
+      "crown": "IX-AUDJPY-SINGLE"
+    },
+    {
+      "date": "2026-11-12",
+      "seq": 37,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "b492ff2930cbfbca92a42e7018547c9ad033790efc6aca5aecccbc1a5e6b8acc",
+      "n": 22,
+      "net": 1626.62,
+      "crown": "IX-GBP-DOUBLE"
+    },
+    {
+      "date": "2026-11-13",
+      "seq": 38,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "15ca36b55fa3bfe4758a22a9ecc96e899319abf5c7b05bd087024361c1d704be",
+      "n": 37,
+      "net": -2030.59,
+      "crown": null
+    },
+    {
+      "date": "2026-11-14",
+      "seq": 39,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "987f47eca1b9273dd7588399dec1cc1d395f391c5aa4e8be3bf4ce63dbf75403",
+      "n": 0,
+      "net": 0,
+      "crown": null
+    },
+    {
+      "date": "2026-11-15",
+      "seq": 40,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "210b5a90c309c2775024bb70e0ed2d9d1cd17dd0392f4bf76382d37f4154c2ff",
+      "n": 0,
+      "net": 0,
+      "crown": null
+    },
+    {
+      "date": "2026-11-16",
+      "seq": 41,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "41f3cbdeed5987edc47a04111d4f13bfb43730ca65e4fc17fde3cd15eef8f51f",
+      "n": 22,
+      "net": -1057.08,
+      "crown": "IX-AUDJPY-SINGLE"
+    },
+    {
+      "date": "2026-11-17",
+      "seq": 42,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "7ff7f02dc7ba24b881bda2cc099eca8cb99e1724563a5259608cb2b2802ff655",
+      "n": 25,
+      "net": 118.27,
+      "crown": "IX-JPY-DOUBLE"
+    },
+    {
+      "date": "2026-11-18",
+      "seq": 43,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "daf8a8fc65e6d6ce0fb0996d5f9e66705a601f5088d58f937ebef49928401cb6",
+      "n": 32,
+      "net": -470.46,
+      "crown": "IX-GBP-DOUBLE"
+    },
+    {
+      "date": "2026-11-19",
+      "seq": 44,
+      "kind": "catchup",
+      "status": "complete",
+      "sha256": "30e50dbbc2a1271aae1535cd83495444fb4480e39387b93b590c4e23809816f5",
+      "n": 1,
+      "net": -104.18,
       "crown": null
     }
   ],

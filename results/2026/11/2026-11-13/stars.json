@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "date": "2026-11-13",
+  "rules": "v1",
+  "rows": [
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "rank": 1,
+      "score": 47.49,
+      "n": 5,
+      "net": -244.15,
+      "retPct": -0.488,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.419,
+        "pf": 0.187,
+        "dd": 0.83,
+        "win": 0.082,
+        "cred": 0.333
+      }
+    },
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "rank": 2,
+      "score": 47.45,
+      "n": 3,
+      "net": -294.45,
+      "retPct": -0.589,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.402,
+        "pf": 0,
+        "dd": 0.865,
+        "win": 0.082,
+        "cred": 0.231
+      }
+    },
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "rank": 3,
+      "score": 46.91,
+      "n": 10,
+      "net": -261.73,
+      "retPct": -0.523,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.413,
+        "pf": 0.345,
+        "dd": 0.704,
+        "win": 0.188,
+        "cred": 0.5
+      }
+    },
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "rank": 4,
+      "score": 43.42,
+      "n": 6,
+      "net": -511.92,
+      "retPct": -1.024,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.329,
+        "pf": 0,
+        "dd": 0.771,
+        "win": 0,
+        "cred": 0.375
+      }
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "rank": 5,
+      "score": 37.98,
+      "n": 11,
+      "net": -678.53,
+      "retPct": -1.357,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.274,
+        "pf": 0.014,
+        "dd": 0.633,
+        "win": 0,
+        "cred": 0.524
+      }
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "label": "IX-EURUSD-SINGLE",
+      "rank": null,
+      "score": 49.01,
+      "n": 2,
+      "net": -39.81,
+      "retPct": -0.08,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 2"
+      ],
+      "comp": {
+        "ret": 0.487,
+        "pf": 0,
+        "dd": 0.984,
+        "win": 0,
+        "cred": 0.167
+      }
+    }
+  ],
+  "crown": null,
+  "withheld": []
+}

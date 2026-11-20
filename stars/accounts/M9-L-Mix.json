@@ -3,7 +3,7 @@
   "key": "M9-L-Mix",
   "label": "M9-L-Mix",
   "fundedDate": "2026-10-21",
-  "asOf": "2026-10-23",
+  "asOf": "2026-11-19",
   "rules": "v1",
   "totals": {
     "days": 3,
@@ -39,7 +39,7 @@
     "month": 0,
     "points": 1,
     "streak": {
-      "cur": 1,
+      "cur": 0,
       "best": 1,
       "bestFrom": "2026-10-22",
       "bestTo": "2026-10-22"
@@ -203,6 +203,249 @@
       "net": -2104.3,
       "score": 15.04,
       "rank": 7,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-24",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-25",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-26",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-27",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-28",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-29",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-30",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-31",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-01",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-02",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-03",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-04",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-05",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-06",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-07",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-08",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-09",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-10",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-11",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-12",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-13",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-14",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-15",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-16",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-17",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-18",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-19",
+      "status": "ended",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
       "crowned": false
     }
   ],

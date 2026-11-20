@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "date": "2026-11-11",
+  "rules": "v1",
+  "rows": [
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "rank": 1,
+      "score": 62.58,
+      "n": 6,
+      "net": 265.74,
+      "retPct": 0.531,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.589,
+        "pf": 1,
+        "dd": 1,
+        "win": 1,
+        "cred": 0.375
+      }
+    },
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "rank": 2,
+      "score": 59.46,
+      "n": 4,
+      "net": 233.54,
+      "retPct": 0.467,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.578,
+        "pf": 1,
+        "dd": 1,
+        "win": 1,
+        "cred": 0.286
+      }
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "rank": 3,
+      "score": 59.45,
+      "n": 9,
+      "net": 36.15,
+      "retPct": 0.072,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.512,
+        "pf": 0.554,
+        "dd": 0.936,
+        "win": 1,
+        "cred": 0.474
+      }
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "label": "IX-EURUSD-SINGLE",
+      "rank": 4,
+      "score": 58.49,
+      "n": 3,
+      "net": 508.38,
+      "retPct": 1.017,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.669,
+        "pf": 1,
+        "dd": 1,
+        "win": 1,
+        "cred": 0.231
+      }
+    },
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "rank": 5,
+      "score": 54.25,
+      "n": 9,
+      "net": -97.52,
+      "retPct": -0.195,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.467,
+        "pf": 0.401,
+        "dd": 0.84,
+        "win": 0.75,
+        "cred": 0.474
+      }
+    },
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "rank": 6,
+      "score": 47.62,
+      "n": 3,
+      "net": -228.45,
+      "retPct": -0.457,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.424,
+        "pf": 0,
+        "dd": 0.909,
+        "win": 0,
+        "cred": 0.231
+      }
+    }
+  ],
+  "crown": {
+    "key": "IX-AUDJPY-SINGLE",
+    "label": "IX-AUDJPY-SINGLE",
+    "score": 62.58,
+    "net": 265.74
+  },
+  "withheld": []
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "date": "2026-10-29",
+  "key": "IX-JPY-SINGLE",
+  "label": "IX-JPY-SINGLE",
+  "status": "ok",
+  "reasons": [],
+  "source": "ledger",
+  "currency": "EUR",
+  "funding": 50000,
+  "n": 4,
+  "wins": 0,
+  "losses": 4,
+  "breakevens": 0,
+  "winRatePct": 0,
+  "grossWin": 0,
+  "grossLoss": 499.68,
+  "net": -499.68,
+  "profitFactor": 0,
+  "retPct": -0.999,
+  "maxDrawdown": 499.68,
+  "ddPct": 0.999,
+  "streaks": {
+    "maxWins": 0,
+    "maxLosses": 4
+  },
+  "r": null,
+  "best": null,
+  "worst": {
+    "symbol": "EURJPY",
+    "net": -244.18,
+    "r": null
+  },
+  "pairs": [
+    {
+      "symbol": "EURJPY",
+      "n": 4,
+      "net": -499.68
+    }
+  ],
+  "chain": {
+    "ok": null,
+    "gap": null
+  }
+}

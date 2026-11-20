@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "date": "2026-11-11",
+  "key": "IX-GBP-DOUBLE",
+  "trades": [
+    {
+      "i": 1,
+      "symbol": "GBPJPY",
+      "side": "long",
+      "net": 73.31,
+      "r": null
+    },
+    {
+      "i": 2,
+      "symbol": "GBPUSD",
+      "side": "short",
+      "net": 0,
+      "r": null
+    },
+    {
+      "i": 3,
+      "symbol": "GBPJPY",
+      "side": "short",
+      "net": 0,
+      "r": null
+    },
+    {
+      "i": 4,
+      "symbol": "GBPUSD",
+      "side": "short",
+      "net": 0,
+      "r": null
+    },
+    {
+      "i": 5,
+      "symbol": "GBPUSD",
+      "side": "short",
+      "net": 20.69,
+      "r": null
+    },
+    {
+      "i": 6,
+      "symbol": "GBPJPY",
+      "side": "long",
+      "net": 0,
+      "r": null
+    },
+    {
+      "i": 7,
+      "symbol": "GBPUSD",
+      "side": "short",
+      "net": 208.35,
+      "r": null
+    },
+    {
+      "i": 8,
+      "symbol": "GBPJPY",
+      "side": "short",
+      "net": -150.15,
+      "r": null
+    },
+    {
+      "i": 9,
+      "symbol": "GBPJPY",
+      "side": "long",
+      "net": -249.72,
+      "r": null
+    }
+  ]
+}

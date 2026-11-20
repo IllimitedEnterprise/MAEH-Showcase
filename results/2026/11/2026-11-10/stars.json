@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "date": "2026-11-10",
+  "rules": "v1",
+  "rows": [
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "rank": 1,
+      "score": 65.45,
+      "n": 7,
+      "net": 690.95,
+      "retPct": 1.382,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.73,
+        "pf": 1,
+        "dd": 0.932,
+        "win": 1,
+        "cred": 0.412
+      }
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "label": "IX-EURUSD-SINGLE",
+      "rank": 2,
+      "score": 62.57,
+      "n": 5,
+      "net": 897.16,
+      "retPct": 1.794,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.799,
+        "pf": 1,
+        "dd": 0.98,
+        "win": 0.75,
+        "cred": 0.333
+      }
+    },
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "rank": 3,
+      "score": 61.67,
+      "n": 5,
+      "net": 594.94,
+      "retPct": 1.19,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.698,
+        "pf": 1,
+        "dd": 0.932,
+        "win": 0.918,
+        "cred": 0.333
+      }
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "rank": 4,
+      "score": 52.46,
+      "n": 9,
+      "net": -146.41,
+      "retPct": -0.293,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.451,
+        "pf": 0,
+        "dd": 0.935,
+        "win": 0.918,
+        "cred": 0.474
+      }
+    },
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "rank": 5,
+      "score": 51.35,
+      "n": 8,
+      "net": -127.41,
+      "retPct": -0.255,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.458,
+        "pf": 0,
+        "dd": 0.94,
+        "win": 0.75,
+        "cred": 0.444
+      }
+    },
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "rank": null,
+      "score": 52.73,
+      "n": 1,
+      "net": 0.74,
+      "retPct": 0.001,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 1"
+      ],
+      "comp": {
+        "ret": 0.5,
+        "pf": 1,
+        "dd": 1,
+        "win": 1,
+        "cred": 0.091
+      }
+    }
+  ],
+  "crown": {
+    "key": "IX-GBP-DOUBLE",
+    "label": "IX-GBP-DOUBLE",
+    "score": 65.45,
+    "net": 690.95
+  },
+  "withheld": []
+}

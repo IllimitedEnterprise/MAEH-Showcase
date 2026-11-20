@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "date": "2026-11-16",
+  "key": "IX-EURUSD-SINGLE",
+  "trades": [
+    {
+      "i": 1,
+      "symbol": "EURUSD",
+      "side": "long",
+      "net": -29.94,
+      "r": null
+    },
+    {
+      "i": 2,
+      "symbol": "EURUSD",
+      "side": "long",
+      "net": -58.99,
+      "r": null
+    },
+    {
+      "i": 3,
+      "symbol": "EURUSD",
+      "side": "long",
+      "net": -83.64,
+      "r": null
+    }
+  ]
+}

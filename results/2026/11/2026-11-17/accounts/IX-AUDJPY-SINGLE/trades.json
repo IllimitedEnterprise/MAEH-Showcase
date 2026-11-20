@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "date": "2026-11-17",
+  "key": "IX-AUDJPY-SINGLE",
+  "trades": [
+    {
+      "i": 1,
+      "symbol": "AUDJPY",
+      "side": "short",
+      "net": 65.07,
+      "r": null
+    },
+    {
+      "i": 2,
+      "symbol": "AUDJPY",
+      "side": "short",
+      "net": 33.11,
+      "r": null
+    }
+  ]
+}

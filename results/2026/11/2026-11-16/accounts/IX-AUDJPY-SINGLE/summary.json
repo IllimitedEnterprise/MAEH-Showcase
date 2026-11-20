@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "date": "2026-11-16",
+  "key": "IX-AUDJPY-SINGLE",
+  "label": "IX-AUDJPY-SINGLE",
+  "status": "ok",
+  "reasons": [],
+  "source": "ledger",
+  "currency": "EUR",
+  "funding": 50000,
+  "n": 3,
+  "wins": 1,
+  "losses": 1,
+  "breakevens": 1,
+  "winRatePct": 50,
+  "grossWin": 39.91,
+  "grossLoss": 35.85,
+  "net": 4.06,
+  "profitFactor": 1.11,
+  "retPct": 0.008,
+  "maxDrawdown": 35.85,
+  "ddPct": 0.072,
+  "streaks": {
+    "maxWins": 1,
+    "maxLosses": 1
+  },
+  "r": null,
+  "best": {
+    "symbol": "AUDJPY",
+    "net": 39.91,
+    "r": null
+  },
+  "worst": {
+    "symbol": "AUDJPY",
+    "net": -35.85,
+    "r": null
+  },
+  "pairs": [
+    {
+      "symbol": "AUDJPY",
+      "n": 3,
+      "net": 4.06
+    }
+  ],
+  "chain": {
+    "ok": null,
+    "gap": null
+  }
+}

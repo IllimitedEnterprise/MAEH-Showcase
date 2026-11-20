@@ -131,6 +131,201 @@
       "n": 31,
       "partialPeriod": false,
       "basis": "backfilled"
+    },
+    {
+      "kind": "day",
+      "period": "2026-10-28",
+      "start": "2026-10-28",
+      "end": "2026-10-28",
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "score": 61.63,
+      "net": 193.29,
+      "n": 10,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-10-29",
+      "start": "2026-10-29",
+      "end": "2026-10-29",
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "score": 55.29,
+      "net": 55.44,
+      "n": 5,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "week",
+      "period": "2026-W44",
+      "start": "2026-10-26",
+      "end": "2026-11-01",
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "score": 56.82,
+      "net": 287.03,
+      "n": 16,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-11-02",
+      "start": "2026-11-02",
+      "end": "2026-11-02",
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "score": 60.96,
+      "net": 530.51,
+      "n": 6,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-11-05",
+      "start": "2026-11-05",
+      "end": "2026-11-05",
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "score": 52.04,
+      "net": 111,
+      "n": 3,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-11-06",
+      "start": "2026-11-06",
+      "end": "2026-11-06",
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "score": 58.41,
+      "net": 482.79,
+      "n": 3,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "week",
+      "period": "2026-W45",
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "score": 56.41,
+      "net": 909.45,
+      "n": 12,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-11-09",
+      "start": "2026-11-09",
+      "end": "2026-11-09",
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "score": 59.21,
+      "net": 94.73,
+      "n": 10,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-11-10",
+      "start": "2026-11-10",
+      "end": "2026-11-10",
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "score": 65.45,
+      "net": 690.95,
+      "n": 7,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-11-11",
+      "start": "2026-11-11",
+      "end": "2026-11-11",
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "score": 62.58,
+      "net": 265.74,
+      "n": 6,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-11-12",
+      "start": "2026-11-12",
+      "end": "2026-11-12",
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "score": 60.16,
+      "net": 488.9,
+      "n": 6,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "week",
+      "period": "2026-W46",
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "score": 61.11,
+      "net": 1047.37,
+      "n": 35,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-11-16",
+      "start": "2026-11-16",
+      "end": "2026-11-16",
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "score": 52.99,
+      "net": 4.06,
+      "n": 3,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-11-17",
+      "start": "2026-11-17",
+      "end": "2026-11-17",
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "score": 61.67,
+      "net": 376.36,
+      "n": 5,
+      "partialPeriod": false,
+      "basis": "catchup"
+    },
+    {
+      "kind": "day",
+      "period": "2026-11-18",
+      "start": "2026-11-18",
+      "end": "2026-11-18",
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "score": 59.81,
+      "net": 267.09,
+      "n": 5,
+      "partialPeriod": false,
+      "basis": "catchup"
     }
   ],
   "periods": [
@@ -156,9 +351,97 @@
         "score": 79.79,
         "net": 2940.54
       }
+    },
+    {
+      "kind": "week",
+      "period": "2026-W43",
+      "start": "2026-10-19",
+      "end": "2026-10-25",
+      "partialPeriod": false,
+      "basis": "mixed",
+      "crown": null
+    },
+    {
+      "kind": "month",
+      "period": "2026-10",
+      "start": "2026-10-07",
+      "end": "2026-10-31",
+      "partialPeriod": true,
+      "basis": "mixed",
+      "crown": null
+    },
+    {
+      "kind": "week",
+      "period": "2026-W44",
+      "start": "2026-10-26",
+      "end": "2026-11-01",
+      "partialPeriod": false,
+      "basis": "catchup",
+      "crown": {
+        "key": "IX-GBPUSD-SINGLE",
+        "label": "IX-GBPUSD-SINGLE",
+        "score": 56.82,
+        "net": 287.03
+      }
+    },
+    {
+      "kind": "week",
+      "period": "2026-W45",
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "partialPeriod": false,
+      "basis": "catchup",
+      "crown": {
+        "key": "IX-JPY-SINGLE",
+        "label": "IX-JPY-SINGLE",
+        "score": 56.41,
+        "net": 909.45
+      }
+    },
+    {
+      "kind": "week",
+      "period": "2026-W46",
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "partialPeriod": false,
+      "basis": "catchup",
+      "crown": {
+        "key": "IX-GBP-DOUBLE",
+        "label": "IX-GBP-DOUBLE",
+        "score": 61.11,
+        "net": 1047.37
+      }
     }
   ],
   "tally": [
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "day": 3,
+      "week": 1,
+      "month": 0,
+      "points": 8,
+      "streak": {
+        "cur": 1,
+        "best": 1,
+        "bestFrom": "2026-11-10",
+        "bestTo": "2026-11-10"
+      }
+    },
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "day": 3,
+      "week": 1,
+      "month": 0,
+      "points": 8,
+      "streak": {
+        "cur": 0,
+        "best": 2,
+        "bestFrom": "2026-11-02",
+        "bestTo": "2026-11-05"
+      }
+    },
     {
       "key": "M9-C-D.CHERRY",
       "label": "M9-C-D.CHERRY",
@@ -174,6 +457,20 @@
       }
     },
     {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "day": 2,
+      "week": 1,
+      "month": 0,
+      "points": 7,
+      "streak": {
+        "cur": 0,
+        "best": 1,
+        "bestFrom": "2026-10-29",
+        "bestTo": "2026-10-29"
+      }
+    },
+    {
       "key": "M9-C-CHERRY",
       "label": "M9-C-CHERRY",
       "day": 3,
@@ -185,6 +482,34 @@
         "best": 2,
         "bestFrom": "2026-10-12",
         "bestTo": "2026-10-13"
+      }
+    },
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "day": 2,
+      "week": 0,
+      "month": 0,
+      "points": 2,
+      "streak": {
+        "cur": 0,
+        "best": 1,
+        "bestFrom": "2026-11-11",
+        "bestTo": "2026-11-11"
+      }
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "day": 2,
+      "week": 0,
+      "month": 0,
+      "points": 2,
+      "streak": {
+        "cur": 0,
+        "best": 1,
+        "bestFrom": "2026-11-09",
+        "bestTo": "2026-11-09"
       }
     },
     {
@@ -223,85 +548,15 @@
       "month": 0,
       "points": 1,
       "streak": {
-        "cur": 1,
+        "cur": 0,
         "best": 1,
         "bestFrom": "2026-10-22",
         "bestTo": "2026-10-22"
       }
     },
     {
-      "key": "IX-AUDJPY-SINGLE",
-      "label": "IX-AUDJPY-SINGLE",
-      "day": 0,
-      "week": 0,
-      "month": 0,
-      "points": 0,
-      "streak": {
-        "cur": 0,
-        "best": 0,
-        "bestFrom": null,
-        "bestTo": null
-      }
-    },
-    {
       "key": "IX-EURUSD-SINGLE",
       "label": "IX-EURUSD-SINGLE",
-      "day": 0,
-      "week": 0,
-      "month": 0,
-      "points": 0,
-      "streak": {
-        "cur": 0,
-        "best": 0,
-        "bestFrom": null,
-        "bestTo": null
-      }
-    },
-    {
-      "key": "IX-GBP-DOUBLE",
-      "label": "IX-GBP-DOUBLE",
-      "day": 0,
-      "week": 0,
-      "month": 0,
-      "points": 0,
-      "streak": {
-        "cur": 0,
-        "best": 0,
-        "bestFrom": null,
-        "bestTo": null
-      }
-    },
-    {
-      "key": "IX-GBPUSD-SINGLE",
-      "label": "IX-GBPUSD-SINGLE",
-      "day": 0,
-      "week": 0,
-      "month": 0,
-      "points": 0,
-      "streak": {
-        "cur": 0,
-        "best": 0,
-        "bestFrom": null,
-        "bestTo": null
-      }
-    },
-    {
-      "key": "IX-JPY-DOUBLE",
-      "label": "IX-JPY-DOUBLE",
-      "day": 0,
-      "week": 0,
-      "month": 0,
-      "points": 0,
-      "streak": {
-        "cur": 0,
-        "best": 0,
-        "bestFrom": null,
-        "bestTo": null
-      }
-    },
-    {
-      "key": "IX-JPY-SINGLE",
-      "label": "IX-JPY-SINGLE",
       "day": 0,
       "week": 0,
       "month": 0,

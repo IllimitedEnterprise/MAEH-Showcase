@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "date": "2026-11-06",
+  "rules": "v1",
+  "rows": [
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "rank": 1,
+      "score": 58.41,
+      "n": 3,
+      "net": 482.79,
+      "retPct": 0.966,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.661,
+        "pf": 1,
+        "dd": 1,
+        "win": 1,
+        "cred": 0.231
+      }
+    },
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "rank": null,
+      "score": 51.25,
+      "n": 2,
+      "net": -45.84,
+      "retPct": -0.092,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 2"
+      ],
+      "comp": {
+        "ret": 0.485,
+        "pf": 0.446,
+        "dd": 0.869,
+        "win": 0.5,
+        "cred": 0.167
+      }
+    },
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "label": "IX-EURUSD-SINGLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    }
+  ],
+  "crown": {
+    "key": "IX-GBPUSD-SINGLE",
+    "label": "IX-GBPUSD-SINGLE",
+    "score": 58.41,
+    "net": 482.79
+  },
+  "withheld": []
+}

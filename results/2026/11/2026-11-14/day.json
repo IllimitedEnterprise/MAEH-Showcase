@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "seq": 39,
+  "date": "2026-11-14",
+  "zone": "Europe/Berlin",
+  "window": {
+    "startUtc": "2026-11-13T23:00:00Z",
+    "endUtc": "2026-11-14T23:00:00Z",
+    "startOff": "+01:00",
+    "endOff": "+01:00",
+    "hours": 24
+  },
+  "kind": "catchup",
+  "status": "complete",
+  "capturedAt": "2026-11-20T07:18:27Z",
+  "rules": "v1",
+  "accounts": {
+    "IX-JPY-SINGLE": "quiet",
+    "IX-EURUSD-SINGLE": "quiet",
+    "IX-GBP-DOUBLE": "quiet",
+    "IX-JPY-DOUBLE": "quiet",
+    "IX-GBPUSD-SINGLE": "quiet",
+    "IX-AUDJPY-SINGLE": "quiet",
+    "M9-B-CHERRY": "ended",
+    "M9-C-CHERRY": "ended",
+    "M9-B-D.CHERRY": "ended",
+    "M9-C-D.CHERRY": "ended",
+    "M9-L-Mix": "ended",
+    "M9-P-SINGLE": "ended",
+    "M9-S-B": "ended",
+    "M9-Y-SINGLE": "ended"
+  },
+  "files": {
+    "README.md": {
+      "sha256": "20eb6c9dc9d7e266e246f5e39321699fe6e761434ae79e4b9ecd98b4855e7119",
+      "bytes": 1128
+    },
+    "accounts/IX-AUDJPY-SINGLE/hours.json": {
+      "sha256": "e1df2e33d42f400ae572dc3cd6be96558aeff4ff5114e03e2bbc76ff732e570c",
+      "bytes": 1849
+    },
+    "accounts/IX-AUDJPY-SINGLE/summary.json": {
+      "sha256": "658affd327b40d4eab38e7b392014ef52134f753c81dc92193baf5317bd77523",
+      "bytes": 570
+    },
+    "accounts/IX-AUDJPY-SINGLE/summary.md": {
+      "sha256": "edc685bd291ed897d1035fc5eb56300d0d84782d314aa46c5cafcbc2a9b39396",
+      "bytes": 289
+    },
+    "accounts/IX-AUDJPY-SINGLE/trades.csv": {
+      "sha256": "2cd3d36985cabb6730e885c67b15806764b49fcd685434610960f2c578419cdb",
+      "bytes": 20
+    },
+    "accounts/IX-AUDJPY-SINGLE/trades.json": {
+      "sha256": "7f733ab8d1312c1e5e00246a274c02615903440e6febbb82f2c509a0ec92999a",
+      "bytes": 87
+    },
+    "accounts/IX-EURUSD-SINGLE/hours.json": {
+      "sha256": "a4cb2b6be21ed27add58dbd6f3f1159da689e639f5035ad2a1d18c98452269a6",
+      "bytes": 1849
+    },
+    "accounts/IX-EURUSD-SINGLE/summary.json": {
+      "sha256": "a2a3615231d9b863d0805486ce434fd3bfb6f1a387ad5d92c857bac5aff0e42c",
+      "bytes": 570
+    },
+    "accounts/IX-EURUSD-SINGLE/summary.md": {
+      "sha256": "3866561b2bfe2b256bbac488b4f06018c5a2a827fd457744e7f8803c8a59ab93",
+      "bytes": 289
+    },
+    "accounts/IX-EURUSD-SINGLE/trades.csv": {
+      "sha256": "2cd3d36985cabb6730e885c67b15806764b49fcd685434610960f2c578419cdb",
+      "bytes": 20
+    },
+    "accounts/IX-EURUSD-SINGLE/trades.json": {
+      "sha256": "c8048ad8fe4783ea6f8ffe63400fff4eaecedaf7a192970208bd3ff66e031070",
+      "bytes": 87
+    },
+    "accounts/IX-GBP-DOUBLE/hours.json": {
+      "sha256": "9d865a561d0418dd87f681f114556456b2691fbe5cca904b951424eceb671c87",
+      "bytes": 1846
+    },
+    "accounts/IX-GBP-DOUBLE/summary.json": {
+      "sha256": "c017379ab3fdc2db9f0cb7196147c888f5bc4a0d24b96616fc77247585d7d566",
+      "bytes": 564
+    },
+    "accounts/IX-GBP-DOUBLE/summary.md": {
+      "sha256": "891868baf185e62f99c808c564db55cde054728b2c4831bdfff2dc0993fad393",
+      "bytes": 286
+    },
+    "accounts/IX-GBP-DOUBLE/trades.csv": {
+      "sha256": "2cd3d36985cabb6730e885c67b15806764b49fcd685434610960f2c578419cdb",
+      "bytes": 20
+    },
+    "accounts/IX-GBP-DOUBLE/trades.json": {
+      "sha256": "904ddec7983bbed0d61242ba745f10e314dd83e4210af7a11ee6cfac16aaba91",
+      "bytes": 84
+    },
+    "accounts/IX-GBPUSD-SINGLE/hours.json": {
+      "sha256": "933084adcbc264a4d2cf2aa0e5ce473f380f10b237880ae62e5f1fa681a34af5",
+      "bytes": 1849
+    },
+    "accounts/IX-GBPUSD-SINGLE/summary.json": {
+      "sha256": "4c481b4d8faf011d833aafe2c33fa5e8a3f530c2279787915329cc84b0e1a72f",
+      "bytes": 570
+    },
+    "accounts/IX-GBPUSD-SINGLE/summary.md": {
+      "sha256": "1a8c1e69e88a604297821e12aa672c749c97bb0613901a98ae0bf4600265996e",
+      "bytes": 289
+    },
+    "accounts/IX-GBPUSD-SINGLE/trades.csv": {
+      "sha256": "2cd3d36985cabb6730e885c67b15806764b49fcd685434610960f2c578419cdb",
+      "bytes": 20
+    },
+    "accounts/IX-GBPUSD-SINGLE/trades.json": {
+      "sha256": "6210c2e0f7b1410e1d21839b8ab04a4ce90df2d39241825b88d020977c74c95e",
+      "bytes": 87
+    },
+    "accounts/IX-JPY-DOUBLE/hours.json": {
+      "sha256": "35f8f260370553dc839dc71d1853445f4756f3e0c687a2821bfe716c0fd8b6c5",
+      "bytes": 1846
+    },
+    "accounts/IX-JPY-DOUBLE/summary.json": {
+      "sha256": "6487316ede3dd1644c93dbfe6bee631bd1e70a67207cd4c4557c7c710669cdb8",
+      "bytes": 564
+    },
+    "accounts/IX-JPY-DOUBLE/summary.md": {
+      "sha256": "b9cea7b70634f55c5c1037c5bc0b89238fbdfc58ab06377f764d4596bd2df7a8",
+      "bytes": 286
+    },
+    "accounts/IX-JPY-DOUBLE/trades.csv": {
+      "sha256": "2cd3d36985cabb6730e885c67b15806764b49fcd685434610960f2c578419cdb",
+      "bytes": 20
+    },
+    "accounts/IX-JPY-DOUBLE/trades.json": {
+      "sha256": "30065726def8497c993961ac21a3d7a1549333a990168b12f3afdf4d58c1f907",
+      "bytes": 84
+    },
+    "accounts/IX-JPY-SINGLE/hours.json": {
+      "sha256": "869b2cf8a697d1d22af2969755d811f7cf1e4aaacde302c3d5d30081fdbc7d34",
+      "bytes": 1846
+    },
+    "accounts/IX-JPY-SINGLE/summary.json": {
+      "sha256": "96254fd7ccec9a710c5e7ede2d0817168f682f6c46be30fa57c76a250aea08b2",
+      "bytes": 564
+    },
+    "accounts/IX-JPY-SINGLE/summary.md": {
+      "sha256": "73c6fafeaec9ca06362c3802b41a730e83ed660a5822011747fbfbaa5bf39cfa",
+      "bytes": 286
+    },
+    "accounts/IX-JPY-SINGLE/trades.csv": {
+      "sha256": "2cd3d36985cabb6730e885c67b15806764b49fcd685434610960f2c578419cdb",
+      "bytes": 20
+    },
+    "accounts/IX-JPY-SINGLE/trades.json": {
+      "sha256": "980687c0b8d09496788caebd5780ae3605e0a77c30f7ff7270da6d606df6f428",
+      "bytes": 84
+    },
+    "desk.json": {
+      "sha256": "2b90742c0d80af8ceb078644977e296758a667c2caa8894be8d06a69fd4135e8",
+      "bytes": 3218
+    },
+    "stars.json": {
+      "sha256": "b683a19c8b363b6c04d214d5c77b2701a312dda7481dff535cd4f462d11559cd",
+      "bytes": 1970
+    }
+  },
+  "prev": {
+    "seq": 38,
+    "date": "2026-11-13",
+    "sha256": "15ca36b55fa3bfe4758a22a9ecc96e899319abf5c7b05bd087024361c1d704be"
+  }
+}

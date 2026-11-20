@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "date": "2026-11-07",
+  "rules": "v1",
+  "rows": [
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "label": "IX-EURUSD-SINGLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    }
+  ],
+  "crown": null,
+  "withheld": []
+}

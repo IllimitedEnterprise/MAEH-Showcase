@@ -1,419 +1,351 @@
 {
   "schema": 1,
   "rules": "v1",
-  "asOf": "2026-10-23",
+  "asOf": "2026-11-19",
   "day": {
-    "date": "2026-10-23",
+    "date": "2026-11-19",
     "rows": [
       {
-        "key": "M9-P-SINGLE",
-        "label": "M9-P-SINGLE",
-        "rank": 1,
-        "score": 47.87,
-        "n": 3,
-        "net": -181.09,
-        "retPct": -0.362,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0.44,
-          "pf": 0,
-          "dd": 0.928,
-          "win": 0,
-          "cred": 0.231
-        }
-      },
-      {
-        "key": "M9-B-D.CHERRY",
-        "label": "M9-B-D.CHERRY",
-        "rank": 2,
-        "score": 40.32,
-        "n": 29,
-        "net": -519.54,
-        "retPct": -1.039,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0.327,
-          "pf": 0.235,
-          "dd": 0.768,
-          "win": 0,
-          "cred": 0.744
-        }
-      },
-      {
-        "key": "M9-S-B",
-        "label": "M9-S-B",
-        "rank": 3,
-        "score": 38.46,
-        "n": 3,
-        "net": -7006,
-        "retPct": -14.012,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0,
-          "pf": 0,
-          "dd": 0,
-          "win": 0,
-          "cred": 0.231
-        }
-      },
-      {
-        "key": "M9-C-D.CHERRY",
-        "label": "M9-C-D.CHERRY",
-        "rank": 4,
-        "score": 32.46,
-        "n": 26,
-        "net": -1122.19,
-        "retPct": -2.244,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0.126,
-          "pf": 0.212,
-          "dd": 0.464,
-          "win": 0.322,
-          "cred": 0.722
-        }
-      },
-      {
-        "key": "M9-B-CHERRY",
-        "label": "M9-B-CHERRY",
-        "rank": 5,
-        "score": 31.62,
-        "n": 63,
-        "net": -409.57,
-        "retPct": -0.819,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0.363,
-          "pf": 0.446,
-          "dd": 0.21,
-          "win": 0,
-          "cred": 0.863
-        }
-      },
-      {
-        "key": "M9-C-CHERRY",
-        "label": "M9-C-CHERRY",
-        "rank": 6,
-        "score": 19.34,
-        "n": 65,
-        "net": -1374.64,
-        "retPct": -2.749,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0.042,
-          "pf": 0.396,
-          "dd": 0,
-          "win": 0.335,
-          "cred": 0.867
-        }
-      },
-      {
-        "key": "M9-L-Mix",
-        "label": "M9-L-Mix",
-        "rank": 7,
-        "score": 15.04,
-        "n": 50,
-        "net": -2104.3,
-        "retPct": -4.209,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0,
-          "pf": 0.204,
-          "dd": 0.085,
-          "win": 0.122,
-          "cred": 0.833
-        }
-      },
-      {
-        "key": "M9-Y-SINGLE",
-        "label": "M9-Y-SINGLE",
+        "key": "IX-EURUSD-SINGLE",
+        "label": "IX-EURUSD-SINGLE",
         "rank": null,
-        "score": 52.08,
-        "n": 2,
-        "net": 0,
-        "retPct": 0,
+        "score": 49.32,
+        "n": 1,
+        "net": -104.18,
+        "retPct": -0.208,
         "qualified": false,
         "why": [
-          "needs 3 closes, has 2"
+          "needs 3 closes, has 1"
         ],
         "comp": {
-          "ret": 0.5,
-          "pf": 0.5,
-          "dd": 1,
-          "win": 0.5,
-          "cred": 0.167
+          "ret": 0.465,
+          "pf": 0,
+          "dd": 0.958,
+          "win": 0,
+          "cred": 0.091
         }
+      },
+      {
+        "key": "IX-AUDJPY-SINGLE",
+        "label": "IX-AUDJPY-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "needs 3 closes, has 0",
+          "needs 1 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-GBP-DOUBLE",
+        "label": "IX-GBP-DOUBLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "needs 3 closes, has 0",
+          "needs 1 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-GBPUSD-SINGLE",
+        "label": "IX-GBPUSD-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "needs 3 closes, has 0",
+          "needs 1 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-JPY-DOUBLE",
+        "label": "IX-JPY-DOUBLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "needs 3 closes, has 0",
+          "needs 1 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "IX-JPY-SINGLE",
+        "label": "IX-JPY-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "needs 3 closes, has 0",
+          "needs 1 active days, has 0"
+        ],
+        "comp": null
       }
     ],
     "crown": null
   },
   "week": {
     "kind": "week",
-    "period": "2026-W43",
-    "start": "2026-10-19",
-    "end": "2026-10-25",
-    "through": "2026-10-23",
+    "period": "2026-W47",
+    "start": "2026-11-16",
+    "end": "2026-11-22",
+    "through": "2026-11-19",
     "complete": false,
     "provisional": true,
     "rows": [
       {
-        "key": "M9-C-D.CHERRY",
-        "label": "M9-C-D.CHERRY",
+        "key": "IX-JPY-DOUBLE",
+        "label": "IX-JPY-DOUBLE",
         "rank": 1,
-        "score": 51.4,
-        "n": 119,
-        "net": -495.93,
-        "retPct": -0.992,
+        "score": 54.97,
+        "n": 20,
+        "net": -128.93,
+        "retPct": -0.258,
         "qualified": true,
         "why": [],
         "comp": {
-          "ret": 0.417,
-          "pf": 0.47,
-          "dd": 0.593,
-          "win": 0.73,
-          "cred": 0.748
-        }
-      },
-      {
-        "key": "M9-B-D.CHERRY",
-        "label": "M9-B-D.CHERRY",
-        "rank": 2,
-        "score": 48.55,
-        "n": 126,
-        "net": -600.74,
-        "retPct": -1.201,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0.4,
+          "ret": 0.479,
           "pf": 0.441,
-          "dd": 0.788,
-          "win": 0.237,
-          "cred": 0.759
+          "dd": 0.927,
+          "win": 0.918,
+          "cred": 0.333
         }
       },
       {
-        "key": "M9-B-CHERRY",
-        "label": "M9-B-CHERRY",
-        "rank": 3,
-        "score": 28.52,
-        "n": 299,
-        "net": -2539.48,
-        "retPct": -5.079,
+        "key": "IX-GBP-DOUBLE",
+        "label": "IX-GBP-DOUBLE",
+        "rank": 2,
+        "score": 52.51,
+        "n": 18,
+        "net": -156.08,
+        "retPct": -0.312,
         "qualified": true,
         "why": [],
         "comp": {
-          "ret": 0.077,
-          "pf": 0.41,
-          "dd": 0.465,
-          "win": 0.182,
-          "cred": 0.882
-        }
-      },
-      {
-        "key": "M9-C-CHERRY",
-        "label": "M9-C-CHERRY",
-        "rank": 4,
-        "score": 20.63,
-        "n": 299,
-        "net": -6103.32,
-        "retPct": -12.207,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0,
-          "pf": 0.366,
-          "dd": 0,
-          "win": 0.625,
-          "cred": 0.882
-        }
-      },
-      {
-        "key": "M9-L-Mix",
-        "label": "M9-L-Mix",
-        "rank": null,
-        "score": 50.32,
-        "n": 81,
-        "net": -196.03,
-        "retPct": -0.392,
-        "qualified": false,
-        "why": [
-          "joined after the period began"
-        ],
-        "comp": {
-          "ret": 0.467,
-          "pf": 0.481,
-          "dd": 0.543,
-          "win": 0.573,
-          "cred": 0.669
-        }
-      },
-      {
-        "key": "M9-P-SINGLE",
-        "label": "M9-P-SINGLE",
-        "rank": null,
-        "score": 53.37,
-        "n": 7,
-        "net": 90.12,
-        "retPct": 0.18,
-        "qualified": false,
-        "why": [
-          "joined after the period began",
-          "needs 10 closes, has 7"
-        ],
-        "comp": {
-          "ret": 0.515,
-          "pf": 0.646,
-          "dd": 0.964,
-          "win": 1,
-          "cred": 0.149
-        }
-      },
-      {
-        "key": "M9-Y-SINGLE",
-        "label": "M9-Y-SINGLE",
-        "rank": null,
-        "score": 54.34,
-        "n": 6,
-        "net": 493.58,
-        "retPct": 0.987,
-        "qualified": false,
-        "why": [
-          "joined after the period began",
-          "needs 10 closes, has 6"
-        ],
-        "comp": {
-          "ret": 0.582,
-          "pf": 1,
-          "dd": 0.999,
-          "win": 1,
-          "cred": 0.13
-        }
-      },
-      {
-        "key": "M9-S-B",
-        "label": "M9-S-B",
-        "rank": null,
-        "score": 45.08,
-        "n": 5,
-        "net": -4710.93,
-        "retPct": -9.422,
-        "qualified": false,
-        "why": [
-          "joined after the period began",
-          "needs 10 closes, has 5"
-        ],
-        "comp": {
-          "ret": 0,
-          "pf": 0.1,
-          "dd": 0,
-          "win": 0.25,
-          "cred": 0.111
+          "ret": 0.474,
+          "pf": 0.446,
+          "dd": 0.909,
+          "win": 0.5,
+          "cred": 0.31
         }
       },
       {
         "key": "IX-AUDJPY-SINGLE",
         "label": "IX-AUDJPY-SINGLE",
-        "rank": null,
-        "score": null,
-        "n": 0,
-        "net": 0,
-        "retPct": null,
-        "qualified": false,
-        "why": [
-          "joined after the period began",
-          "no funding record to score against",
-          "needs 10 closes, has 0",
-          "needs 2 active days, has 0"
-        ],
-        "comp": null
+        "rank": 3,
+        "score": 50.5,
+        "n": 11,
+        "net": -342.33,
+        "retPct": -0.685,
+        "qualified": true,
+        "why": [],
+        "comp": {
+          "ret": 0.443,
+          "pf": 0.111,
+          "dd": 0.911,
+          "win": 0.64,
+          "cred": 0.216
+        }
       },
       {
         "key": "IX-EURUSD-SINGLE",
         "label": "IX-EURUSD-SINGLE",
-        "rank": null,
-        "score": null,
-        "n": 0,
-        "net": 0,
-        "retPct": null,
-        "qualified": false,
-        "why": [
-          "joined after the period began",
-          "no funding record to score against",
-          "needs 10 closes, has 0",
-          "needs 2 active days, has 0"
-        ],
-        "comp": null
-      },
-      {
-        "key": "IX-GBP-DOUBLE",
-        "label": "IX-GBP-DOUBLE",
-        "rank": null,
-        "score": null,
-        "n": 0,
-        "net": 0,
-        "retPct": null,
-        "qualified": false,
-        "why": [
-          "joined after the period began",
-          "no funding record to score against",
-          "needs 10 closes, has 0",
-          "needs 2 active days, has 0"
-        ],
-        "comp": null
+        "rank": 4,
+        "score": 46.06,
+        "n": 13,
+        "net": -947.81,
+        "retPct": -1.896,
+        "qualified": true,
+        "why": [],
+        "comp": {
+          "ret": 0.342,
+          "pf": 0,
+          "dd": 0.81,
+          "win": 0,
+          "cred": 0.245
+        }
       },
       {
         "key": "IX-GBPUSD-SINGLE",
         "label": "IX-GBPUSD-SINGLE",
         "rank": null,
-        "score": null,
-        "n": 0,
-        "net": 0,
-        "retPct": null,
+        "score": 50.84,
+        "n": 9,
+        "net": -138.55,
+        "retPct": -0.277,
         "qualified": false,
         "why": [
-          "joined after the period began",
-          "no funding record to score against",
-          "needs 10 closes, has 0",
-          "needs 2 active days, has 0"
+          "needs 10 closes, has 9"
         ],
-        "comp": null
-      },
-      {
-        "key": "IX-JPY-DOUBLE",
-        "label": "IX-JPY-DOUBLE",
-        "rank": null,
-        "score": null,
-        "n": 0,
-        "net": 0,
-        "retPct": null,
-        "qualified": false,
-        "why": [
-          "joined after the period began",
-          "no funding record to score against",
-          "needs 10 closes, has 0",
-          "needs 2 active days, has 0"
-        ],
-        "comp": null
+        "comp": {
+          "ret": 0.477,
+          "pf": 0.371,
+          "dd": 0.908,
+          "win": 0.36,
+          "cred": 0.184
+        }
       },
       {
         "key": "IX-JPY-SINGLE",
         "label": "IX-JPY-SINGLE",
         "rank": null,
+        "score": 54.25,
+        "n": 9,
+        "net": 200.25,
+        "retPct": 0.401,
+        "qualified": false,
+        "why": [
+          "needs 10 closes, has 9"
+        ],
+        "comp": {
+          "ret": 0.533,
+          "pf": 0.672,
+          "dd": 0.934,
+          "win": 1,
+          "cred": 0.184
+        }
+      },
+      {
+        "key": "M9-B-CHERRY",
+        "label": "M9-B-CHERRY",
+        "rank": null,
         "score": null,
         "n": 0,
         "net": 0,
         "retPct": null,
         "qualified": false,
         "why": [
-          "joined after the period began",
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-B-D.CHERRY",
+        "label": "M9-B-D.CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-C-CHERRY",
+        "label": "M9-C-CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-C-D.CHERRY",
+        "label": "M9-C-D.CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-L-Mix",
+        "label": "M9-L-Mix",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-P-SINGLE",
+        "label": "M9-P-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-S-B",
+        "label": "M9-S-B",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "no funding record to score against",
+          "needs 10 closes, has 0",
+          "needs 2 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-Y-SINGLE",
+        "label": "M9-Y-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
           "no funding record to score against",
           "needs 10 closes, has 0",
           "needs 2 active days, has 0"
@@ -422,218 +354,142 @@
       }
     ],
     "leader": {
-      "key": "M9-C-D.CHERRY",
-      "label": "M9-C-D.CHERRY",
-      "score": 51.4,
-      "net": -495.93
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "score": 54.97,
+      "net": -128.93
     },
     "crown": null
   },
   "month": {
     "kind": "month",
-    "period": "2026-10",
-    "start": "2026-10-07",
-    "end": "2026-10-31",
-    "through": "2026-10-23",
+    "period": "2026-11",
+    "start": "2026-11-01",
+    "end": "2026-11-30",
+    "through": "2026-11-19",
     "complete": false,
     "provisional": true,
     "rows": [
       {
-        "key": "M9-C-D.CHERRY",
-        "label": "M9-C-D.CHERRY",
+        "key": "IX-JPY-SINGLE",
+        "label": "IX-JPY-SINGLE",
         "rank": 1,
-        "score": 53.99,
-        "n": 362,
-        "net": -729.07,
-        "retPct": -1.458,
+        "score": 54.89,
+        "n": 39,
+        "net": 779.78,
+        "retPct": 1.56,
         "qualified": true,
         "why": [],
         "comp": {
-          "ret": 0.439,
-          "pf": 0.485,
-          "dd": 0.654,
-          "win": 0.78,
-          "cred": 0.751
+          "ret": 0.565,
+          "pf": 0.6,
+          "dd": 0.906,
+          "win": 0.847,
+          "cred": 0.245
         }
       },
       {
-        "key": "M9-C-CHERRY",
-        "label": "M9-C-CHERRY",
+        "key": "IX-GBPUSD-SINGLE",
+        "label": "IX-GBPUSD-SINGLE",
         "rank": 2,
-        "score": 44.39,
-        "n": 734,
-        "net": 373.91,
-        "retPct": 0.748,
+        "score": 54.61,
+        "n": 41,
+        "net": 882.94,
+        "retPct": 1.766,
         "qualified": true,
         "why": [],
         "comp": {
-          "ret": 0.531,
-          "pf": 0.504,
-          "dd": 0.029,
-          "win": 0.762,
-          "cred": 0.859
+          "ret": 0.574,
+          "pf": 0.644,
+          "dd": 0.924,
+          "win": 0.613,
+          "cred": 0.255
         }
       },
       {
-        "key": "M9-B-D.CHERRY",
-        "label": "M9-B-D.CHERRY",
-        "rank": 3,
-        "score": 40.53,
-        "n": 369,
-        "net": -3170.82,
-        "retPct": -6.342,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0.236,
-          "pf": 0.41,
-          "dd": 0.65,
-          "win": 0.237,
-          "cred": 0.755
-        }
-      },
-      {
-        "key": "M9-B-CHERRY",
-        "label": "M9-B-CHERRY",
-        "rank": 4,
-        "score": 40.2,
-        "n": 771,
-        "net": -2819.15,
-        "retPct": -5.638,
-        "qualified": true,
-        "why": [],
-        "comp": {
-          "ret": 0.265,
-          "pf": 0.458,
-          "dd": 0.597,
-          "win": 0.265,
-          "cred": 0.865
-        }
-      },
-      {
-        "key": "M9-L-Mix",
-        "label": "M9-L-Mix",
+        "key": "IX-JPY-DOUBLE",
+        "label": "IX-JPY-DOUBLE",
         "rank": null,
-        "score": 52.76,
-        "n": 81,
-        "net": -196.03,
-        "retPct": -0.392,
+        "score": 54.11,
+        "n": 65,
+        "net": -540.38,
+        "retPct": -1.081,
         "qualified": false,
         "why": [
-          "joined after the period began",
-          "needs 5 active days, has 2"
+          "joined after the period began"
         ],
         "comp": {
-          "ret": 0.484,
-          "pf": 0.481,
-          "dd": 0.771,
-          "win": 0.573,
-          "cred": 0.403
+          "ret": 0.455,
+          "pf": 0.42,
+          "dd": 0.9,
+          "win": 0.84,
+          "cred": 0.351
         }
       },
       {
-        "key": "M9-P-SINGLE",
-        "label": "M9-P-SINGLE",
+        "key": "IX-GBP-DOUBLE",
+        "label": "IX-GBP-DOUBLE",
         "rank": null,
-        "score": 51.26,
-        "n": 7,
-        "net": 90.12,
-        "retPct": 0.18,
+        "score": 55.64,
+        "n": 53,
+        "net": 891.29,
+        "retPct": 1.783,
         "qualified": false,
         "why": [
-          "joined after the period began",
-          "needs 30 closes, has 7",
-          "needs 5 active days, has 2"
+          "joined after the period began"
         ],
         "comp": {
-          "ret": 0.508,
-          "pf": 0.646,
-          "dd": 0.982,
-          "win": 1,
-          "cred": 0.055
-        }
-      },
-      {
-        "key": "M9-Y-SINGLE",
-        "label": "M9-Y-SINGLE",
-        "rank": null,
-        "score": 51.51,
-        "n": 6,
-        "net": 493.58,
-        "retPct": 0.987,
-        "qualified": false,
-        "why": [
-          "joined after the period began",
-          "needs 30 closes, has 6",
-          "needs 5 active days, has 2"
-        ],
-        "comp": {
-          "ret": 0.541,
-          "pf": 1,
-          "dd": 0.999,
-          "win": 1,
-          "cred": 0.048
-        }
-      },
-      {
-        "key": "M9-S-B",
-        "label": "M9-S-B",
-        "rank": null,
-        "score": 48.7,
-        "n": 5,
-        "net": -4710.93,
-        "retPct": -9.422,
-        "qualified": false,
-        "why": [
-          "joined after the period began",
-          "needs 30 closes, has 5",
-          "needs 5 active days, has 2"
-        ],
-        "comp": {
-          "ret": 0.107,
-          "pf": 0.1,
-          "dd": 0.299,
-          "win": 0.25,
-          "cred": 0.04
+          "ret": 0.574,
+          "pf": 0.6,
+          "dd": 0.92,
+          "win": 0.695,
+          "cred": 0.306
         }
       },
       {
         "key": "IX-AUDJPY-SINGLE",
         "label": "IX-AUDJPY-SINGLE",
         "rank": null,
-        "score": null,
-        "n": 0,
-        "net": 0,
-        "retPct": null,
+        "score": 52.86,
+        "n": 38,
+        "net": -324.82,
+        "retPct": -0.65,
         "qualified": false,
         "why": [
-          "joined after the period began",
-          "no funding record to score against",
-          "needs 30 closes, has 0",
-          "needs 5 active days, has 0"
+          "joined after the period began"
         ],
-        "comp": null
+        "comp": {
+          "ret": 0.473,
+          "pf": 0.396,
+          "dd": 0.915,
+          "win": 0.813,
+          "cred": 0.241
+        }
       },
       {
         "key": "IX-EURUSD-SINGLE",
         "label": "IX-EURUSD-SINGLE",
         "rank": null,
-        "score": null,
-        "n": 0,
-        "net": 0,
-        "retPct": null,
+        "score": 51.34,
+        "n": 23,
+        "net": 417.92,
+        "retPct": 0.836,
         "qualified": false,
         "why": [
           "joined after the period began",
-          "no funding record to score against",
-          "needs 30 closes, has 0",
-          "needs 5 active days, has 0"
+          "needs 30 closes, has 23"
         ],
-        "comp": null
+        "comp": {
+          "ret": 0.535,
+          "pf": 0.621,
+          "dd": 0.901,
+          "win": 0.132,
+          "cred": 0.161
+        }
       },
       {
-        "key": "IX-GBP-DOUBLE",
-        "label": "IX-GBP-DOUBLE",
+        "key": "M9-B-CHERRY",
+        "label": "M9-B-CHERRY",
         "rank": null,
         "score": null,
         "n": 0,
@@ -641,7 +497,6 @@
         "retPct": null,
         "qualified": false,
         "why": [
-          "joined after the period began",
           "no funding record to score against",
           "needs 30 closes, has 0",
           "needs 5 active days, has 0"
@@ -649,8 +504,8 @@
         "comp": null
       },
       {
-        "key": "IX-GBPUSD-SINGLE",
-        "label": "IX-GBPUSD-SINGLE",
+        "key": "M9-B-D.CHERRY",
+        "label": "M9-B-D.CHERRY",
         "rank": null,
         "score": null,
         "n": 0,
@@ -658,7 +513,6 @@
         "retPct": null,
         "qualified": false,
         "why": [
-          "joined after the period began",
           "no funding record to score against",
           "needs 30 closes, has 0",
           "needs 5 active days, has 0"
@@ -666,8 +520,8 @@
         "comp": null
       },
       {
-        "key": "IX-JPY-DOUBLE",
-        "label": "IX-JPY-DOUBLE",
+        "key": "M9-C-CHERRY",
+        "label": "M9-C-CHERRY",
         "rank": null,
         "score": null,
         "n": 0,
@@ -675,7 +529,6 @@
         "retPct": null,
         "qualified": false,
         "why": [
-          "joined after the period began",
           "no funding record to score against",
           "needs 30 closes, has 0",
           "needs 5 active days, has 0"
@@ -683,8 +536,8 @@
         "comp": null
       },
       {
-        "key": "IX-JPY-SINGLE",
-        "label": "IX-JPY-SINGLE",
+        "key": "M9-C-D.CHERRY",
+        "label": "M9-C-D.CHERRY",
         "rank": null,
         "score": null,
         "n": 0,
@@ -692,7 +545,70 @@
         "retPct": null,
         "qualified": false,
         "why": [
-          "joined after the period began",
+          "no funding record to score against",
+          "needs 30 closes, has 0",
+          "needs 5 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-L-Mix",
+        "label": "M9-L-Mix",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "no funding record to score against",
+          "needs 30 closes, has 0",
+          "needs 5 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-P-SINGLE",
+        "label": "M9-P-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "no funding record to score against",
+          "needs 30 closes, has 0",
+          "needs 5 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-S-B",
+        "label": "M9-S-B",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
+          "no funding record to score against",
+          "needs 30 closes, has 0",
+          "needs 5 active days, has 0"
+        ],
+        "comp": null
+      },
+      {
+        "key": "M9-Y-SINGLE",
+        "label": "M9-Y-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0,
+        "retPct": null,
+        "qualified": false,
+        "why": [
           "no funding record to score against",
           "needs 30 closes, has 0",
           "needs 5 active days, has 0"
@@ -701,14 +617,42 @@
       }
     ],
     "leader": {
-      "key": "M9-C-D.CHERRY",
-      "label": "M9-C-D.CHERRY",
-      "score": 53.99,
-      "net": -729.07
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "score": 54.89,
+      "net": 779.78
     },
     "crown": null
   },
   "tally": [
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "day": 3,
+      "week": 1,
+      "month": 0,
+      "points": 8,
+      "streak": {
+        "cur": 1,
+        "best": 1,
+        "bestFrom": "2026-11-10",
+        "bestTo": "2026-11-10"
+      }
+    },
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "day": 3,
+      "week": 1,
+      "month": 0,
+      "points": 8,
+      "streak": {
+        "cur": 0,
+        "best": 2,
+        "bestFrom": "2026-11-02",
+        "bestTo": "2026-11-05"
+      }
+    },
     {
       "key": "M9-C-D.CHERRY",
       "label": "M9-C-D.CHERRY",
@@ -724,6 +668,20 @@
       }
     },
     {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "day": 2,
+      "week": 1,
+      "month": 0,
+      "points": 7,
+      "streak": {
+        "cur": 0,
+        "best": 1,
+        "bestFrom": "2026-10-29",
+        "bestTo": "2026-10-29"
+      }
+    },
+    {
       "key": "M9-C-CHERRY",
       "label": "M9-C-CHERRY",
       "day": 3,
@@ -735,6 +693,34 @@
         "best": 2,
         "bestFrom": "2026-10-12",
         "bestTo": "2026-10-13"
+      }
+    },
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "day": 2,
+      "week": 0,
+      "month": 0,
+      "points": 2,
+      "streak": {
+        "cur": 0,
+        "best": 1,
+        "bestFrom": "2026-11-11",
+        "bestTo": "2026-11-11"
+      }
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "day": 2,
+      "week": 0,
+      "month": 0,
+      "points": 2,
+      "streak": {
+        "cur": 0,
+        "best": 1,
+        "bestFrom": "2026-11-09",
+        "bestTo": "2026-11-09"
       }
     },
     {
@@ -773,85 +759,15 @@
       "month": 0,
       "points": 1,
       "streak": {
-        "cur": 1,
+        "cur": 0,
         "best": 1,
         "bestFrom": "2026-10-22",
         "bestTo": "2026-10-22"
       }
     },
     {
-      "key": "IX-AUDJPY-SINGLE",
-      "label": "IX-AUDJPY-SINGLE",
-      "day": 0,
-      "week": 0,
-      "month": 0,
-      "points": 0,
-      "streak": {
-        "cur": 0,
-        "best": 0,
-        "bestFrom": null,
-        "bestTo": null
-      }
-    },
-    {
       "key": "IX-EURUSD-SINGLE",
       "label": "IX-EURUSD-SINGLE",
-      "day": 0,
-      "week": 0,
-      "month": 0,
-      "points": 0,
-      "streak": {
-        "cur": 0,
-        "best": 0,
-        "bestFrom": null,
-        "bestTo": null
-      }
-    },
-    {
-      "key": "IX-GBP-DOUBLE",
-      "label": "IX-GBP-DOUBLE",
-      "day": 0,
-      "week": 0,
-      "month": 0,
-      "points": 0,
-      "streak": {
-        "cur": 0,
-        "best": 0,
-        "bestFrom": null,
-        "bestTo": null
-      }
-    },
-    {
-      "key": "IX-GBPUSD-SINGLE",
-      "label": "IX-GBPUSD-SINGLE",
-      "day": 0,
-      "week": 0,
-      "month": 0,
-      "points": 0,
-      "streak": {
-        "cur": 0,
-        "best": 0,
-        "bestFrom": null,
-        "bestTo": null
-      }
-    },
-    {
-      "key": "IX-JPY-DOUBLE",
-      "label": "IX-JPY-DOUBLE",
-      "day": 0,
-      "week": 0,
-      "month": 0,
-      "points": 0,
-      "streak": {
-        "cur": 0,
-        "best": 0,
-        "bestFrom": null,
-        "bestTo": null
-      }
-    },
-    {
-      "key": "IX-JPY-SINGLE",
-      "label": "IX-JPY-SINGLE",
       "day": 0,
       "week": 0,
       "month": 0,

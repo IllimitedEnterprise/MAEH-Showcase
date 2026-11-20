@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "date": "2026-11-17",
+  "key": "IX-JPY-DOUBLE",
+  "label": "IX-JPY-DOUBLE",
+  "status": "ok",
+  "reasons": [],
+  "source": "ledger",
+  "currency": "EUR",
+  "funding": 50000,
+  "n": 5,
+  "wins": 5,
+  "losses": 0,
+  "breakevens": 0,
+  "winRatePct": 100,
+  "grossWin": 376.36,
+  "grossLoss": 0,
+  "net": 376.36,
+  "profitFactor": null,
+  "retPct": 0.753,
+  "maxDrawdown": 0,
+  "ddPct": 0,
+  "streaks": {
+    "maxWins": 5,
+    "maxLosses": 0
+  },
+  "r": null,
+  "best": {
+    "symbol": "EURJPY",
+    "net": 123.76,
+    "r": null
+  },
+  "worst": null,
+  "pairs": [
+    {
+      "symbol": "EURJPY",
+      "n": 3,
+      "net": 272.47
+    },
+    {
+      "symbol": "AUDJPY",
+      "n": 2,
+      "net": 103.89
+    }
+  ],
+  "chain": {
+    "ok": null,
+    "gap": null
+  }
+}

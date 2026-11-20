@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "date": "2026-11-17",
+  "key": "IX-GBP-DOUBLE",
+  "label": "IX-GBP-DOUBLE",
+  "status": "ok",
+  "reasons": [],
+  "source": "ledger",
+  "currency": "EUR",
+  "funding": 50000,
+  "n": 8,
+  "wins": 4,
+  "losses": 4,
+  "breakevens": 0,
+  "winRatePct": 50,
+  "grossWin": 202.68,
+  "grossLoss": 511.04,
+  "net": -308.36,
+  "profitFactor": 0.4,
+  "retPct": -0.617,
+  "maxDrawdown": 340.84,
+  "ddPct": 0.682,
+  "streaks": {
+    "maxWins": 2,
+    "maxLosses": 2
+  },
+  "r": null,
+  "best": {
+    "symbol": "GBPJPY",
+    "net": 82.39,
+    "r": null
+  },
+  "worst": {
+    "symbol": "GBPJPY",
+    "net": -252.5,
+    "r": null
+  },
+  "pairs": [
+    {
+      "symbol": "GBPJPY",
+      "n": 4,
+      "net": -92.54
+    },
+    {
+      "symbol": "GBPUSD",
+      "n": 4,
+      "net": -215.82
+    }
+  ],
+  "chain": {
+    "ok": null,
+    "gap": null
+  }
+}

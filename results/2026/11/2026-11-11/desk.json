@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "date": "2026-11-11",
+  "status": "complete",
+  "accounts": {
+    "ok": 6,
+    "quiet": 0,
+    "partial": 0,
+    "unverified": 0,
+    "prefunding": 0,
+    "ended": 8
+  },
+  "n": 34,
+  "wins": 20,
+  "losses": 6,
+  "winRatePct": 76.9,
+  "net": 717.84,
+  "grossWin": 1568.41,
+  "grossLoss": 850.57,
+  "profitFactor": 1.84,
+  "best": {
+    "key": "IX-EURUSD-SINGLE",
+    "net": 508.38
+  },
+  "worst": {
+    "key": "IX-JPY-SINGLE",
+    "net": -228.45
+  },
+  "perAccount": [
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "status": "ok",
+      "n": 3,
+      "net": -228.45
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "label": "IX-EURUSD-SINGLE",
+      "status": "ok",
+      "n": 3,
+      "net": 508.38
+    },
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "status": "ok",
+      "n": 9,
+      "net": -97.52
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "status": "ok",
+      "n": 9,
+      "net": 36.15
+    },
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "status": "ok",
+      "n": 4,
+      "net": 233.54
+    },
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "status": "ok",
+      "n": 6,
+      "net": 265.74
+    }
+  ],
+  "hours": {
+    "basis": "entry-of-closes",
+    "zone": "Europe/Berlin",
+    "buckets": [
+      {
+        "h": "00:00",
+        "off": "+01:00",
+        "n": 3
+      },
+      {
+        "h": "01:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "02:00",
+        "off": "+01:00",
+        "n": 4
+      },
+      {
+        "h": "03:00",
+        "off": "+01:00",
+        "n": 2
+      },
+      {
+        "h": "04:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "05:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "06:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "07:00",
+        "off": "+01:00",
+        "n": 2
+      },
+      {
+        "h": "08:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "09:00",
+        "off": "+01:00",
+        "n": 3
+      },
+      {
+        "h": "10:00",
+        "off": "+01:00",
+        "n": 1
+      },
+      {
+        "h": "11:00",
+        "off": "+01:00",
+        "n": 3
+      },
+      {
+        "h": "12:00",
+        "off": "+01:00",
+        "n": 2
+      },
+      {
+        "h": "13:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "14:00",
+        "off": "+01:00",
+        "n": 5
+      },
+      {
+        "h": "15:00",
+        "off": "+01:00",
+        "n": 7
+      },
+      {
+        "h": "16:00",
+        "off": "+01:00",
+        "n": 1
+      },
+      {
+        "h": "17:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "18:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "19:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "20:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "21:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "22:00",
+        "off": "+01:00",
+        "n": 0
+      },
+      {
+        "h": "23:00",
+        "off": "+01:00",
+        "n": 0
+      }
+    ],
+    "earlier": 1,
+    "unknown": 0,
+    "total": 34
+  }
+}

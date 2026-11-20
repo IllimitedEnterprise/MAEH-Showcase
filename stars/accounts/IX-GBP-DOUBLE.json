@@ -3,42 +3,65 @@
   "key": "IX-GBP-DOUBLE",
   "label": "IX-GBP-DOUBLE",
   "fundedDate": "2026-11-02",
-  "asOf": "2026-10-23",
+  "asOf": "2026-11-19",
   "rules": "v1",
   "totals": {
-    "days": 0,
-    "activeDays": 0,
-    "n": 0,
-    "wins": 0,
-    "losses": 0,
-    "breakevens": 0,
-    "winRatePct": null,
-    "net": 0,
-    "grossWin": 0,
-    "grossLoss": 0,
-    "profitFactor": null,
-    "retPct": null,
-    "maxDrawdown": 0,
-    "ddPct": null,
+    "days": 18,
+    "activeDays": 8,
+    "n": 53,
+    "wins": 26,
+    "losses": 19,
+    "breakevens": 8,
+    "winRatePct": 57.8,
+    "net": 891.29,
+    "grossWin": 3684.12,
+    "grossLoss": 2792.83,
+    "profitFactor": 1.32,
+    "retPct": 1.783,
+    "maxDrawdown": 795.87,
+    "ddPct": 1.592,
     "streaks": {
-      "maxWins": 0,
-      "maxLosses": 0
+      "maxWins": 5,
+      "maxLosses": 4
     }
   },
-  "bestDay": null,
-  "worstDay": null,
+  "bestDay": {
+    "date": "2026-11-10",
+    "net": 690.95
+  },
+  "worstDay": {
+    "date": "2026-11-17",
+    "net": -308.36
+  },
   "crowns": {
-    "day": 0,
-    "week": 0,
+    "day": 3,
+    "week": 1,
     "month": 0,
-    "points": 0,
+    "points": 8,
     "streak": {
-      "cur": 0,
-      "best": 0,
-      "bestFrom": null,
-      "bestTo": null
+      "cur": 1,
+      "best": 1,
+      "bestFrom": "2026-11-10",
+      "bestTo": "2026-11-10"
     },
-    "awards": []
+    "awards": [
+      {
+        "kind": "day",
+        "period": "2026-11-10"
+      },
+      {
+        "kind": "day",
+        "period": "2026-11-12"
+      },
+      {
+        "kind": "week",
+        "period": "2026-W46"
+      },
+      {
+        "kind": "day",
+        "period": "2026-11-18"
+      }
+    ]
   },
   "form": [
     {
@@ -193,14 +216,365 @@
       "score": null,
       "rank": null,
       "crowned": false
+    },
+    {
+      "date": "2026-10-24",
+      "status": "prefunding",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-25",
+      "status": "prefunding",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-26",
+      "status": "prefunding",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-27",
+      "status": "prefunding",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-28",
+      "status": "prefunding",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-29",
+      "status": "prefunding",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-30",
+      "status": "prefunding",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-10-31",
+      "status": "prefunding",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-01",
+      "status": "prefunding",
+      "n": 0,
+      "net": null,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-02",
+      "status": "quiet",
+      "n": 0,
+      "net": 0,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-03",
+      "status": "quiet",
+      "n": 0,
+      "net": 0,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-04",
+      "status": "quiet",
+      "n": 0,
+      "net": 0,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-05",
+      "status": "quiet",
+      "n": 0,
+      "net": 0,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-06",
+      "status": "quiet",
+      "n": 0,
+      "net": 0,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-07",
+      "status": "quiet",
+      "n": 0,
+      "net": 0,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-08",
+      "status": "quiet",
+      "n": 0,
+      "net": 0,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-09",
+      "status": "ok",
+      "n": 3,
+      "net": 226.77,
+      "score": 57.62,
+      "rank": 3,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-10",
+      "status": "ok",
+      "n": 7,
+      "net": 690.95,
+      "score": 65.45,
+      "rank": 1,
+      "crowned": true
+    },
+    {
+      "date": "2026-11-11",
+      "status": "ok",
+      "n": 9,
+      "net": -97.52,
+      "score": 54.25,
+      "rank": 5,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-12",
+      "status": "ok",
+      "n": 6,
+      "net": 488.9,
+      "score": 60.16,
+      "rank": 1,
+      "crowned": true
+    },
+    {
+      "date": "2026-11-13",
+      "status": "ok",
+      "n": 10,
+      "net": -261.73,
+      "score": 46.91,
+      "rank": 3,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-14",
+      "status": "quiet",
+      "n": 0,
+      "net": 0,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-15",
+      "status": "quiet",
+      "n": 0,
+      "net": 0,
+      "score": null,
+      "rank": null,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-16",
+      "status": "ok",
+      "n": 5,
+      "net": -114.81,
+      "score": 49.02,
+      "rank": 2,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-17",
+      "status": "ok",
+      "n": 8,
+      "net": -308.36,
+      "score": 49.28,
+      "rank": 3,
+      "crowned": false
+    },
+    {
+      "date": "2026-11-18",
+      "status": "ok",
+      "n": 5,
+      "net": 267.09,
+      "score": 59.81,
+      "rank": 1,
+      "crowned": true
+    },
+    {
+      "date": "2026-11-19",
+      "status": "quiet",
+      "n": 0,
+      "net": 0,
+      "score": null,
+      "rank": null,
+      "crowned": false
     }
   ],
-  "pairs": [],
+  "pairs": [
+    {
+      "symbol": "GBPJPY",
+      "n": 27,
+      "net": -62.23
+    },
+    {
+      "symbol": "GBPUSD",
+      "n": 26,
+      "net": 953.52
+    }
+  ],
   "hours": {
     "basis": "entry-of-closes",
-    "buckets": [],
-    "earlier": 0,
+    "buckets": [
+      {
+        "h": "00:00",
+        "n": 3
+      },
+      {
+        "h": "01:00",
+        "n": 1
+      },
+      {
+        "h": "02:00",
+        "n": 2
+      },
+      {
+        "h": "03:00",
+        "n": 0
+      },
+      {
+        "h": "04:00",
+        "n": 0
+      },
+      {
+        "h": "05:00",
+        "n": 2
+      },
+      {
+        "h": "06:00",
+        "n": 1
+      },
+      {
+        "h": "07:00",
+        "n": 3
+      },
+      {
+        "h": "08:00",
+        "n": 4
+      },
+      {
+        "h": "09:00",
+        "n": 7
+      },
+      {
+        "h": "10:00",
+        "n": 4
+      },
+      {
+        "h": "11:00",
+        "n": 1
+      },
+      {
+        "h": "12:00",
+        "n": 2
+      },
+      {
+        "h": "13:00",
+        "n": 0
+      },
+      {
+        "h": "14:00",
+        "n": 3
+      },
+      {
+        "h": "15:00",
+        "n": 2
+      },
+      {
+        "h": "16:00",
+        "n": 6
+      },
+      {
+        "h": "17:00",
+        "n": 1
+      },
+      {
+        "h": "18:00",
+        "n": 3
+      },
+      {
+        "h": "19:00",
+        "n": 0
+      },
+      {
+        "h": "20:00",
+        "n": 1
+      },
+      {
+        "h": "21:00",
+        "n": 1
+      },
+      {
+        "h": "22:00",
+        "n": 0
+      },
+      {
+        "h": "23:00",
+        "n": 0
+      }
+    ],
+    "earlier": 6,
     "unknown": 0,
-    "total": 0
+    "total": 53
   }
 }

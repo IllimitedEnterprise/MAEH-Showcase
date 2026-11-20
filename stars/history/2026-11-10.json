@@ -1,0 +1,376 @@
+{
+  "schema": 1,
+  "date": "2026-11-10",
+  "rules": "v1",
+  "day": {
+    "rows": [
+      {
+        "key": "IX-GBP-DOUBLE",
+        "rank": 1,
+        "score": 65.45,
+        "n": 7,
+        "net": 690.95
+      },
+      {
+        "key": "IX-EURUSD-SINGLE",
+        "rank": 2,
+        "score": 62.57,
+        "n": 5,
+        "net": 897.16
+      },
+      {
+        "key": "IX-GBPUSD-SINGLE",
+        "rank": 3,
+        "score": 61.67,
+        "n": 5,
+        "net": 594.94
+      },
+      {
+        "key": "IX-JPY-DOUBLE",
+        "rank": 4,
+        "score": 52.46,
+        "n": 9,
+        "net": -146.41
+      },
+      {
+        "key": "IX-AUDJPY-SINGLE",
+        "rank": 5,
+        "score": 51.35,
+        "n": 8,
+        "net": -127.41
+      },
+      {
+        "key": "IX-JPY-SINGLE",
+        "rank": null,
+        "score": 52.73,
+        "n": 1,
+        "net": 0.74
+      }
+    ],
+    "crown": {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "score": 65.45,
+      "net": 690.95
+    }
+  },
+  "week": {
+    "period": "2026-W46",
+    "through": "2026-11-10",
+    "complete": false,
+    "rows": [
+      {
+        "key": "IX-GBP-DOUBLE",
+        "rank": 1,
+        "score": 57.05,
+        "n": 10,
+        "net": 917.72
+      },
+      {
+        "key": "IX-JPY-DOUBLE",
+        "rank": 2,
+        "score": 55.16,
+        "n": 19,
+        "net": -51.68
+      },
+      {
+        "key": "IX-AUDJPY-SINGLE",
+        "rank": 3,
+        "score": 52.49,
+        "n": 12,
+        "net": -109.15
+      },
+      {
+        "key": "IX-GBPUSD-SINGLE",
+        "rank": null,
+        "score": 53.48,
+        "n": 7,
+        "net": 443.51
+      },
+      {
+        "key": "IX-JPY-SINGLE",
+        "rank": null,
+        "score": 53.51,
+        "n": 7,
+        "net": 189.44
+      },
+      {
+        "key": "IX-EURUSD-SINGLE",
+        "rank": null,
+        "score": 53.55,
+        "n": 5,
+        "net": 897.16
+      },
+      {
+        "key": "M9-B-CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-B-D.CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-C-CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-C-D.CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-L-Mix",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-P-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-S-B",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-Y-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      }
+    ],
+    "leader": {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "score": 57.05,
+      "net": 917.72
+    },
+    "crown": null
+  },
+  "month": {
+    "period": "2026-11",
+    "through": "2026-11-10",
+    "complete": false,
+    "rows": [
+      {
+        "key": "IX-GBPUSD-SINGLE",
+        "rank": null,
+        "score": 52.76,
+        "n": 21,
+        "net": 553.37
+      },
+      {
+        "key": "IX-JPY-DOUBLE",
+        "rank": null,
+        "score": 52.33,
+        "n": 19,
+        "net": -51.68
+      },
+      {
+        "key": "IX-JPY-SINGLE",
+        "rank": null,
+        "score": 53.59,
+        "n": 19,
+        "net": 1098.89
+      },
+      {
+        "key": "IX-AUDJPY-SINGLE",
+        "rank": null,
+        "score": 51.06,
+        "n": 12,
+        "net": -109.15
+      },
+      {
+        "key": "IX-GBP-DOUBLE",
+        "rank": null,
+        "score": 52.51,
+        "n": 10,
+        "net": 917.72
+      },
+      {
+        "key": "IX-EURUSD-SINGLE",
+        "rank": null,
+        "score": 51.16,
+        "n": 5,
+        "net": 897.16
+      },
+      {
+        "key": "M9-B-CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-B-D.CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-C-CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-C-D.CHERRY",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-L-Mix",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-P-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-S-B",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      },
+      {
+        "key": "M9-Y-SINGLE",
+        "rank": null,
+        "score": null,
+        "n": 0,
+        "net": 0
+      }
+    ],
+    "leader": null,
+    "crown": null
+  },
+  "tally": [
+    {
+      "key": "IX-JPY-SINGLE",
+      "points": 8,
+      "day": 3,
+      "week": 1,
+      "month": 0
+    },
+    {
+      "key": "M9-C-D.CHERRY",
+      "points": 8,
+      "day": 3,
+      "week": 1,
+      "month": 0
+    },
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "points": 7,
+      "day": 2,
+      "week": 1,
+      "month": 0
+    },
+    {
+      "key": "M9-C-CHERRY",
+      "points": 3,
+      "day": 3,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "IX-GBP-DOUBLE",
+      "points": 1,
+      "day": 1,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "points": 1,
+      "day": 1,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "M9-B-CHERRY",
+      "points": 1,
+      "day": 1,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "M9-B-D.CHERRY",
+      "points": 1,
+      "day": 1,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "M9-L-Mix",
+      "points": 1,
+      "day": 1,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "points": 0,
+      "day": 0,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "points": 0,
+      "day": 0,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "M9-P-SINGLE",
+      "points": 0,
+      "day": 0,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "M9-S-B",
+      "points": 0,
+      "day": 0,
+      "week": 0,
+      "month": 0
+    },
+    {
+      "key": "M9-Y-SINGLE",
+      "points": 0,
+      "day": 0,
+      "week": 0,
+      "month": 0
+    }
+  ]
+}

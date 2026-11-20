@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "date": "2026-11-11",
+  "key": "IX-AUDJPY-SINGLE",
+  "trades": [
+    {
+      "i": 1,
+      "symbol": "AUDJPY",
+      "side": "long",
+      "net": 8.45,
+      "r": null
+    },
+    {
+      "i": 2,
+      "symbol": "AUDJPY",
+      "side": "long",
+      "net": 67.73,
+      "r": null
+    },
+    {
+      "i": 3,
+      "symbol": "AUDJPY",
+      "side": "long",
+      "net": 15.82,
+      "r": null
+    },
+    {
+      "i": 4,
+      "symbol": "AUDJPY",
+      "side": "long",
+      "net": 44,
+      "r": null
+    },
+    {
+      "i": 5,
+      "symbol": "AUDJPY",
+      "side": "long",
+      "net": 60.92,
+      "r": null
+    },
+    {
+      "i": 6,
+      "symbol": "AUDJPY",
+      "side": "long",
+      "net": 68.82,
+      "r": null
+    }
+  ]
+}

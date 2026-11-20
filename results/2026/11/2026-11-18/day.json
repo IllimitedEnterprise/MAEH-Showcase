@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "seq": 43,
+  "date": "2026-11-18",
+  "zone": "Europe/Berlin",
+  "window": {
+    "startUtc": "2026-11-17T23:00:00Z",
+    "endUtc": "2026-11-18T23:00:00Z",
+    "startOff": "+01:00",
+    "endOff": "+01:00",
+    "hours": 24
+  },
+  "kind": "catchup",
+  "status": "complete",
+  "capturedAt": "2026-11-20T07:18:27Z",
+  "rules": "v1",
+  "accounts": {
+    "IX-JPY-SINGLE": "ok",
+    "IX-EURUSD-SINGLE": "ok",
+    "IX-GBP-DOUBLE": "ok",
+    "IX-JPY-DOUBLE": "ok",
+    "IX-GBPUSD-SINGLE": "ok",
+    "IX-AUDJPY-SINGLE": "ok",
+    "M9-B-CHERRY": "ended",
+    "M9-C-CHERRY": "ended",
+    "M9-B-D.CHERRY": "ended",
+    "M9-C-D.CHERRY": "ended",
+    "M9-L-Mix": "ended",
+    "M9-P-SINGLE": "ended",
+    "M9-S-B": "ended",
+    "M9-Y-SINGLE": "ended"
+  },
+  "files": {
+    "README.md": {
+      "sha256": "8060608cbd94045ff7ef6ba2baa3990e7b9eb91924d5bd682475f5ad1bf553ad",
+      "bytes": 1142
+    },
+    "accounts/IX-AUDJPY-SINGLE/hours.json": {
+      "sha256": "002b3cfb6f581388d38a4e39dd72633ca71397b38d2a8e7d48b4a1237460a7b6",
+      "bytes": 1849
+    },
+    "accounts/IX-AUDJPY-SINGLE/summary.json": {
+      "sha256": "16a0ec86228ad172917a50e96a4bc0a9413dc40f073d49ca77da64b25b007f33",
+      "bytes": 783
+    },
+    "accounts/IX-AUDJPY-SINGLE/summary.md": {
+      "sha256": "02da12ae47ac8516c0f29cce7e7dd72beb04ab22ba5b823d6663f3cf0311e9dd",
+      "bytes": 384
+    },
+    "accounts/IX-AUDJPY-SINGLE/trades.csv": {
+      "sha256": "b623da047aba53bac1fb58409a9abffe945a9aca0af8cd0417e136c91b878ab4",
+      "bytes": 153
+    },
+    "accounts/IX-AUDJPY-SINGLE/trades.json": {
+      "sha256": "206ddaa13349ea2428ef5d5196873097d1f53421a23f07af1f22e2f3318014be",
+      "bytes": 756
+    },
+    "accounts/IX-EURUSD-SINGLE/hours.json": {
+      "sha256": "712c88ad8b335daba87aa80165a65b5153c7a1bef9b51f104436ce47656125e4",
+      "bytes": 1849
+    },
+    "accounts/IX-EURUSD-SINGLE/summary.json": {
+      "sha256": "85cdc25bbe456196c197aa618e9ae9cee3739adf10239d55db1a0da0a3f23ac0",
+      "bytes": 719
+    },
+    "accounts/IX-EURUSD-SINGLE/summary.md": {
+      "sha256": "2d258778a57d036e62e339911abcdc59e666d242fde4c3404466db830a1f1573",
+      "bytes": 324
+    },
+    "accounts/IX-EURUSD-SINGLE/trades.csv": {
+      "sha256": "336731b5867f09c106be6604236c0d2eab9d4cdc380afd8060b3a7899e4f01e1",
+      "bytes": 149
+    },
+    "accounts/IX-EURUSD-SINGLE/trades.json": {
+      "sha256": "132b84d768d2bc92b5a6b82478f73b6d68d50d504bb1e75d653de6294ae226b1",
+      "bytes": 748
+    },
+    "accounts/IX-GBP-DOUBLE/hours.json": {
+      "sha256": "d4a8c382cb04c9e461e190c07df25e628fddc30abcdf0c7aa3aefdac0aeeaed4",
+      "bytes": 1846
+    },
+    "accounts/IX-GBP-DOUBLE/summary.json": {
+      "sha256": "ccbbcd782dc5cac57c39b45592f197c4fd83735e7d05b19b74a44bfc84f4103f",
+      "bytes": 848
+    },
+    "accounts/IX-GBP-DOUBLE/summary.md": {
+      "sha256": "413c038db274bea9f81ed756d73b6156bbc4b5e197104a5d0165b5c948677dba",
+      "bytes": 399
+    },
+    "accounts/IX-GBP-DOUBLE/trades.csv": {
+      "sha256": "4d7e7660cf5ba06b6bdc49a2b09a43a083333ee126f5734e996b037354ef52a6",
+      "bytes": 135
+    },
+    "accounts/IX-GBP-DOUBLE/trades.json": {
+      "sha256": "8a6a4e19a55924c70b28882062c981e07214bf4809e622c902012845bb6dbd30",
+      "bytes": 650
+    },
+    "accounts/IX-GBPUSD-SINGLE/hours.json": {
+      "sha256": "0ffcd8734b0771951f5df078ce3781ab31a1ff246d5dbc62f78ba151fef4c56c",
+      "bytes": 1849
+    },
+    "accounts/IX-GBPUSD-SINGLE/summary.json": {
+      "sha256": "4093e55d9698b7cda0f2d5e0cdc0e073cdf1ba5f328c295d334c39b1d5c16bbf",
+      "bytes": 708
+    },
+    "accounts/IX-GBPUSD-SINGLE/summary.md": {
+      "sha256": "1b9f78a48ee72bfe86165533ee90af030730582505dee30756314e688a1dd88c",
+      "bytes": 376
+    },
+    "accounts/IX-GBPUSD-SINGLE/trades.csv": {
+      "sha256": "4fcf37e41b63b507ce110912842d8143c4e6fc3fe47910bb13d8993bec15e431",
+      "bytes": 88
+    },
+    "accounts/IX-GBPUSD-SINGLE/trades.json": {
+      "sha256": "3398215ff556155cd440947ab250eae45dc6a6f465915fe4015744e051e777d5",
+      "bytes": 427
+    },
+    "accounts/IX-JPY-DOUBLE/hours.json": {
+      "sha256": "2e77c17a35627f3c958892c8f872a4ceb0132b325124503de616e18ce9e24e59",
+      "bytes": 1846
+    },
+    "accounts/IX-JPY-DOUBLE/summary.json": {
+      "sha256": "e6e175585ae2feab3da37e76a5df9d8b4fe01fde439555cbb2af9a55a657c3b7",
+      "bytes": 854
+    },
+    "accounts/IX-JPY-DOUBLE/summary.md": {
+      "sha256": "d6ad4fdb81e5040dcde024ccde448eca788b8db4b962b3f5a65996ae67242e38",
+      "bytes": 405
+    },
+    "accounts/IX-JPY-DOUBLE/trades.csv": {
+      "sha256": "912f8b7e1f60c156eac2ef8dbfde3f31ea8fe0478d17c1018f268c65f2034d37",
+      "bytes": 218
+    },
+    "accounts/IX-JPY-DOUBLE/trades.json": {
+      "sha256": "7515f6640c906bbae8f24d800ea7965491233eb50370569fc8e85c52bc85386a",
+      "bytes": 1088
+    },
+    "accounts/IX-JPY-SINGLE/hours.json": {
+      "sha256": "aca51c16f99183f89c1114afc31aa5d7fc98601076898e26fc5d30329ac5b8ee",
+      "bytes": 1846
+    },
+    "accounts/IX-JPY-SINGLE/summary.json": {
+      "sha256": "92eaea6020f7c584b27a904d59988d8b31b81f51dcef94ddfe0f78ea4b765e46",
+      "bytes": 704
+    },
+    "accounts/IX-JPY-SINGLE/summary.md": {
+      "sha256": "1a73796d0fbd4f29993079b158705fbe4a7255db059544471b9b7f9b780fe63e",
+      "bytes": 372
+    },
+    "accounts/IX-JPY-SINGLE/trades.csv": {
+      "sha256": "5ecbdaec317869acaed5eb02b6e7190baaf96af2205eada51bf4d68bffa44b57",
+      "bytes": 85
+    },
+    "accounts/IX-JPY-SINGLE/trades.json": {
+      "sha256": "cdad42a3b6431011cc0a865ed9f96dd17cb5c474d1eaad3aa5262961b714fab1",
+      "bytes": 421
+    },
+    "desk.json": {
+      "sha256": "35253d9a9db15ecd11522cfc6da7b9fbde532d329bc5329a2ac61aa31530b160",
+      "bytes": 3349
+    },
+    "stars.json": {
+      "sha256": "ecbfc89883581bc28f076384ef5af7db6f8f5a030135a9e4096792b9d0a5883a",
+      "bytes": 2263
+    }
+  },
+  "prev": {
+    "seq": 42,
+    "date": "2026-11-17",
+    "sha256": "7ff7f02dc7ba24b881bda2cc099eca8cb99e1724563a5259608cb2b2802ff655"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "date": "2026-11-09",
+  "key": "IX-GBP-DOUBLE",
+  "trades": [
+    {
+      "i": 1,
+      "symbol": "GBPUSD",
+      "side": "long",
+      "net": 47.29,
+      "r": null
+    },
+    {
+      "i": 2,
+      "symbol": "GBPJPY",
+      "side": "long",
+      "net": 116.83,
+      "r": null
+    },
+    {
+      "i": 3,
+      "symbol": "GBPJPY",
+      "side": "long",
+      "net": 62.65,
+      "r": null
+    }
+  ]
+}

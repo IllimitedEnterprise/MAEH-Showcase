@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "seq": 20,
+  "date": "2026-10-26",
+  "zone": "Europe/Berlin",
+  "window": {
+    "startUtc": "2026-10-25T23:00:00Z",
+    "endUtc": "2026-10-26T23:00:00Z",
+    "startOff": "+01:00",
+    "endOff": "+01:00",
+    "hours": 24
+  },
+  "kind": "catchup",
+  "status": "complete",
+  "capturedAt": "2026-11-20T07:18:27Z",
+  "rules": "v1",
+  "accounts": {
+    "IX-JPY-SINGLE": "ok",
+    "IX-EURUSD-SINGLE": "prefunding",
+    "IX-GBP-DOUBLE": "prefunding",
+    "IX-JPY-DOUBLE": "prefunding",
+    "IX-GBPUSD-SINGLE": "ok",
+    "IX-AUDJPY-SINGLE": "prefunding",
+    "M9-B-CHERRY": "ended",
+    "M9-C-CHERRY": "ended",
+    "M9-B-D.CHERRY": "ended",
+    "M9-C-D.CHERRY": "ended",
+    "M9-L-Mix": "ended",
+    "M9-P-SINGLE": "ended",
+    "M9-S-B": "ended",
+    "M9-Y-SINGLE": "ended"
+  },
+  "files": {
+    "README.md": {
+      "sha256": "33cdaef9fbc0104e4aaf7d5c7ebce5adec55fca0ac3d28453eeaf48470864d14",
+      "bytes": 1168
+    },
+    "accounts/IX-GBPUSD-SINGLE/hours.json": {
+      "sha256": "b232453d275d3cf9c2a7ca03caa2ceb50839a715d55e14527af379e4ace956d6",
+      "bytes": 1849
+    },
+    "accounts/IX-GBPUSD-SINGLE/summary.json": {
+      "sha256": "9a298e2d70786dc37fdf11f40cc5233e8c927900f46063a31b17149e1b4fccb1",
+      "bytes": 705
+    },
+    "accounts/IX-GBPUSD-SINGLE/summary.md": {
+      "sha256": "d6c6bf64cd3fba8bcbff675cc76cce0fb7f02b67223e9c570d95b8f8b92f8997",
+      "bytes": 374
+    },
+    "accounts/IX-GBPUSD-SINGLE/trades.csv": {
+      "sha256": "ca30542a2ba62b686f736ee1268d68c593ba5aeb44d809a3ced5153b97c378b5",
+      "bytes": 62
+    },
+    "accounts/IX-GBPUSD-SINGLE/trades.json": {
+      "sha256": "e2deb6823228ae21f4c58b37619fd714340393c8fdf4fe53f142f72130fe6ce9",
+      "bytes": 307
+    },
+    "accounts/IX-JPY-SINGLE/hours.json": {
+      "sha256": "6110627861945dbff9f925df0331f5d65f5d811384ea8883100d7043d7f0f5f5",
+      "bytes": 1846
+    },
+    "accounts/IX-JPY-SINGLE/summary.json": {
+      "sha256": "3064812076deab4b7eb9a6f5ea90cf77954321642e0e325e370480a2b18efafe",
+      "bytes": 703
+    },
+    "accounts/IX-JPY-SINGLE/summary.md": {
+      "sha256": "c6b849f3fc5650c463c0488e2320c3693018072bc84808ddd675d7140a55f451",
+      "bytes": 371
+    },
+    "accounts/IX-JPY-SINGLE/trades.csv": {
+      "sha256": "f68ec95951571dc1871c8d68074e65119d163e0898e0ed7467fcedca7a3a63a6",
+      "bytes": 42
+    },
+    "accounts/IX-JPY-SINGLE/trades.json": {
+      "sha256": "baaca8d95555e6b6a1605ed13f012f1bbbb1a902433517ec7db521ef59772d92",
+      "bytes": 198
+    },
+    "desk.json": {
+      "sha256": "4c81c86ceb06d480c0b03eba1432bbf5074b9554c9733c774f1a9dd98b1f48fd",
+      "bytes": 2794
+    },
+    "stars.json": {
+      "sha256": "0ea1e5a29443df05382817b3e05e9165ae751397110c904019f3cc0847501628",
+      "bytes": 867
+    }
+  },
+  "prev": {
+    "seq": 19,
+    "date": "2026-10-25",
+    "sha256": "26d3af175a58b6143ac8424275581975fe1cf517a0578e9ecc08dcf28d39dcb5"
+  }
+}

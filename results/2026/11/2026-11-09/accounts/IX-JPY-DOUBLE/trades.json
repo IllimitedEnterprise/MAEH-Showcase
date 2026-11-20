@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "date": "2026-11-09",
+  "key": "IX-JPY-DOUBLE",
+  "trades": [
+    {
+      "i": 1,
+      "symbol": "AUDJPY",
+      "side": "long",
+      "net": 69.69,
+      "r": null
+    },
+    {
+      "i": 2,
+      "symbol": "AUDJPY",
+      "side": "long",
+      "net": 88.95,
+      "r": null
+    },
+    {
+      "i": 3,
+      "symbol": "EURJPY",
+      "side": "short",
+      "net": -165.26,
+      "r": null
+    },
+    {
+      "i": 4,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": 33.96,
+      "r": null
+    },
+    {
+      "i": 5,
+      "symbol": "AUDJPY",
+      "side": "long",
+      "net": 0,
+      "r": null
+    },
+    {
+      "i": 6,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": -114.31,
+      "r": null
+    },
+    {
+      "i": 7,
+      "symbol": "AUDJPY",
+      "side": "short",
+      "net": -81.41,
+      "r": null
+    },
+    {
+      "i": 8,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": 53.12,
+      "r": null
+    },
+    {
+      "i": 9,
+      "symbol": "AUDJPY",
+      "side": "long",
+      "net": 16.38,
+      "r": null
+    },
+    {
+      "i": 10,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": 193.61,
+      "r": null
+    }
+  ]
+}

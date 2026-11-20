@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "date": "2026-11-17",
+  "key": "IX-EURUSD-SINGLE",
+  "label": "IX-EURUSD-SINGLE",
+  "status": "ok",
+  "reasons": [],
+  "source": "ledger",
+  "currency": "EUR",
+  "funding": 50000,
+  "n": 3,
+  "wins": 0,
+  "losses": 1,
+  "breakevens": 2,
+  "winRatePct": 0,
+  "grossWin": 0,
+  "grossLoss": 110.04,
+  "net": -110.04,
+  "profitFactor": 0,
+  "retPct": -0.22,
+  "maxDrawdown": 110.04,
+  "ddPct": 0.22,
+  "streaks": {
+    "maxWins": 0,
+    "maxLosses": 1
+  },
+  "r": null,
+  "best": null,
+  "worst": {
+    "symbol": "EURUSD",
+    "net": -110.04,
+    "r": null
+  },
+  "pairs": [
+    {
+      "symbol": "EURUSD",
+      "n": 3,
+      "net": -110.04
+    }
+  ],
+  "chain": {
+    "ok": null,
+    "gap": null
+  }
+}

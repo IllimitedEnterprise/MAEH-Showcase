@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "date": "2026-11-03",
+  "key": "IX-GBPUSD-SINGLE",
+  "label": "IX-GBPUSD-SINGLE",
+  "status": "ok",
+  "reasons": [],
+  "source": "ledger",
+  "currency": "EUR",
+  "funding": 50000,
+  "n": 1,
+  "wins": 1,
+  "losses": 0,
+  "breakevens": 0,
+  "winRatePct": 100,
+  "grossWin": 28.68,
+  "grossLoss": 0,
+  "net": 28.68,
+  "profitFactor": null,
+  "retPct": 0.057,
+  "maxDrawdown": 0,
+  "ddPct": 0,
+  "streaks": {
+    "maxWins": 1,
+    "maxLosses": 0
+  },
+  "r": null,
+  "best": {
+    "symbol": "GBPUSD",
+    "net": 28.68,
+    "r": null
+  },
+  "worst": null,
+  "pairs": [
+    {
+      "symbol": "GBPUSD",
+      "n": 1,
+      "net": 28.68
+    }
+  ],
+  "chain": {
+    "ok": null,
+    "gap": null
+  }
+}

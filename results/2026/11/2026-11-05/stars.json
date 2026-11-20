@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "date": "2026-11-05",
+  "rules": "v1",
+  "rows": [
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "rank": 1,
+      "score": 52.04,
+      "n": 3,
+      "net": 111,
+      "retPct": 0.222,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.537,
+        "pf": 0.658,
+        "dd": 0.919,
+        "win": 0.082,
+        "cred": 0.231
+      }
+    },
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "rank": 2,
+      "score": 46.27,
+      "n": 7,
+      "net": -168.55,
+      "retPct": -0.337,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.444,
+        "pf": 0,
+        "dd": 0.928,
+        "win": 0,
+        "cred": 0.412
+      }
+    },
+    {
+      "key": "IX-AUDJPY-SINGLE",
+      "label": "IX-AUDJPY-SINGLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-EURUSD-SINGLE",
+      "label": "IX-EURUSD-SINGLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-GBP-DOUBLE",
+      "label": "IX-GBP-DOUBLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    },
+    {
+      "key": "IX-JPY-DOUBLE",
+      "label": "IX-JPY-DOUBLE",
+      "rank": null,
+      "score": null,
+      "n": 0,
+      "net": 0,
+      "retPct": null,
+      "qualified": false,
+      "why": [
+        "needs 3 closes, has 0",
+        "needs 1 active days, has 0"
+      ],
+      "comp": null
+    }
+  ],
+  "crown": {
+    "key": "IX-JPY-SINGLE",
+    "label": "IX-JPY-SINGLE",
+    "score": 52.04,
+    "net": 111
+  },
+  "withheld": []
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "date": "2026-10-27",
+  "rules": "v1",
+  "rows": [
+    {
+      "key": "IX-GBPUSD-SINGLE",
+      "label": "IX-GBPUSD-SINGLE",
+      "rank": 1,
+      "score": 52.37,
+      "n": 4,
+      "net": -42.11,
+      "retPct": -0.084,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.486,
+        "pf": 0.415,
+        "dd": 0.922,
+        "win": 0.5,
+        "cred": 0.286
+      }
+    },
+    {
+      "key": "IX-JPY-SINGLE",
+      "label": "IX-JPY-SINGLE",
+      "rank": 2,
+      "score": 49.87,
+      "n": 3,
+      "net": -53.58,
+      "retPct": -0.107,
+      "qualified": true,
+      "why": [],
+      "comp": {
+        "ret": 0.482,
+        "pf": 0.25,
+        "dd": 0.957,
+        "win": 0.082,
+        "cred": 0.231
+      }
+    }
+  ],
+  "crown": null,
+  "withheld": []
+}

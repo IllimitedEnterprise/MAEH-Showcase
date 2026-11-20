@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "date": "2026-10-28",
+  "key": "IX-JPY-SINGLE",
+  "trades": [
+    {
+      "i": 1,
+      "symbol": "EURJPY",
+      "side": "short",
+      "net": 104.02,
+      "r": null
+    },
+    {
+      "i": 2,
+      "symbol": "EURJPY",
+      "side": "short",
+      "net": 114.33,
+      "r": null
+    },
+    {
+      "i": 3,
+      "symbol": "EURJPY",
+      "side": "short",
+      "net": 52.99,
+      "r": null
+    },
+    {
+      "i": 4,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": 0,
+      "r": null
+    },
+    {
+      "i": 5,
+      "symbol": "EURJPY",
+      "side": "short",
+      "net": -150.22,
+      "r": null
+    },
+    {
+      "i": 6,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": 80.8,
+      "r": null
+    },
+    {
+      "i": 7,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": 72.83,
+      "r": null
+    },
+    {
+      "i": 8,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": 35.75,
+      "r": null
+    },
+    {
+      "i": 9,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": 112.35,
+      "r": null
+    },
+    {
+      "i": 10,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": -229.56,
+      "r": null
+    }
+  ]
+}

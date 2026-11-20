@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "key": "IX-GBPUSD-SINGLE",
+  "trades": [
+    {
+      "i": 1,
+      "symbol": "GBPUSD",
+      "side": "long",
+      "net": -120.31,
+      "r": null
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # M9-L-Mix
 
-Account report as of 2026-10-23. Rules v1. Demo account; not advice.
+Account report as of 2026-11-19. Rules v1. Demo account; not advice.
 
 | | |
 |---|---|
@@ -17,15 +17,26 @@ Account report as of 2026-10-23. Rules v1. Demo account; not advice.
 
 ## Crowns
 
-Day crowns 1, week crowns 0, month crowns 0: 1 points. Current day-crown streak 1; best 1 (2026-10-22 to 2026-10-22).
+Day crowns 1, week crowns 0, month crowns 0: 1 points. Current day-crown streak 0; best 1 (2026-10-22 to 2026-10-22).
 
 ## Recent form
 
 | Date | Status | Closes | Net | Score | Rank | Crown |
 |---|---|---:|---:|---:|---:|---|
-| 2026-10-23 | ok | 50 | -2104.30 | 15.04 | 7 |  |
-| 2026-10-22 | ok | 31 | +1908.27 | 86.17 | 1 | Star |
-| 2026-10-21 | quiet | 0 | 0.00 | - | - |  |
+| 2026-11-19 | ended | 0 | - | - | - |  |
+| 2026-11-18 | ended | 0 | - | - | - |  |
+| 2026-11-17 | ended | 0 | - | - | - |  |
+| 2026-11-16 | ended | 0 | - | - | - |  |
+| 2026-11-15 | ended | 0 | - | - | - |  |
+| 2026-11-14 | ended | 0 | - | - | - |  |
+| 2026-11-13 | ended | 0 | - | - | - |  |
+| 2026-11-12 | ended | 0 | - | - | - |  |
+| 2026-11-11 | ended | 0 | - | - | - |  |
+| 2026-11-10 | ended | 0 | - | - | - |  |
+| 2026-11-09 | ended | 0 | - | - | - |  |
+| 2026-11-08 | ended | 0 | - | - | - |  |
+| 2026-11-07 | ended | 0 | - | - | - |  |
+| 2026-11-06 | ended | 0 | - | - | - |  |
 
 ## Pairs
 

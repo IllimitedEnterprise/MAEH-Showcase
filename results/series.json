@@ -1599,6 +1599,2544 @@
           "cum": 493.58
         }
       }
+    },
+    {
+      "date": "2026-10-24",
+      "desk": {
+        "n": 0,
+        "net": 0,
+        "cum": -10668.39
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-10-25",
+      "desk": {
+        "n": 0,
+        "net": 0,
+        "cum": -10668.39
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "desk": {
+        "n": 3,
+        "net": 150.69,
+        "cum": -10517.7
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 1,
+          "net": 52.29,
+          "cum": 52.29
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 2,
+          "net": 98.4,
+          "cum": 98.4
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-10-27",
+      "desk": {
+        "n": 7,
+        "net": -95.69,
+        "cum": -10613.39
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": -53.58,
+          "cum": -1.29
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 4,
+          "net": -42.11,
+          "cum": 56.29
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "desk": {
+        "n": 13,
+        "net": 368.59,
+        "cum": -10244.8
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 10,
+          "net": 193.29,
+          "cum": 192
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": 175.3,
+          "cum": 231.59
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "desk": {
+        "n": 9,
+        "net": -444.24,
+        "cum": -10689.04
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 4,
+          "net": -499.68,
+          "cum": -307.68
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 5,
+          "net": 55.44,
+          "cum": 287.03
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "desk": {
+        "n": 3,
+        "net": 59.81,
+        "cum": -10629.23
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 1,
+          "net": 59.81,
+          "cum": -247.87
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 2,
+          "net": 0,
+          "cum": 287.03
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "desk": {
+        "n": 0,
+        "net": 0,
+        "cum": -10629.23
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": -247.87
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 287.03
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "desk": {
+        "n": 0,
+        "net": 0,
+        "cum": -10629.23
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": -247.87
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 287.03
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "prefunding",
+          "n": 0,
+          "net": null,
+          "cum": null
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "desk": {
+        "n": 8,
+        "net": 417.76,
+        "cum": -10211.47
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 6,
+          "net": 530.51,
+          "cum": 282.64
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 2,
+          "net": -112.75,
+          "cum": 174.28
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "desk": {
+        "n": 1,
+        "net": 28.68,
+        "cum": -10182.79
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 282.64
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 1,
+          "net": 28.68,
+          "cum": 202.96
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "desk": {
+        "n": 2,
+        "net": 193.47,
+        "cum": -9989.32
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 1,
+          "net": 313.78,
+          "cum": 596.42
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 1,
+          "net": -120.31,
+          "cum": 82.65
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "desk": {
+        "n": 10,
+        "net": -57.55,
+        "cum": -10046.87
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": 111,
+          "cum": 707.42
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 7,
+          "net": -168.55,
+          "cum": -85.9
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "desk": {
+        "n": 5,
+        "net": 436.95,
+        "cum": -9609.92
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 2,
+          "net": -45.84,
+          "cum": 661.58
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": 482.79,
+          "cum": 396.89
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "desk": {
+        "n": 0,
+        "net": 0,
+        "cum": -9609.92
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 661.58
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 396.89
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "desk": {
+        "n": 0,
+        "net": 0,
+        "cum": -9609.92
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 661.58
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 396.89
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "desk": {
+        "n": 25,
+        "net": 377.03,
+        "cum": -9232.89
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 6,
+          "net": 188.7,
+          "cum": 850.28
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 0
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "ok",
+          "n": 3,
+          "net": 226.77,
+          "cum": 226.77
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "ok",
+          "n": 10,
+          "net": 94.73,
+          "cum": 94.73
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 2,
+          "net": -151.43,
+          "cum": 245.46
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "ok",
+          "n": 4,
+          "net": 18.26,
+          "cum": 18.26
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "desk": {
+        "n": 35,
+        "net": 1909.97,
+        "cum": -7322.92
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 1,
+          "net": 0.74,
+          "cum": 851.02
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "ok",
+          "n": 5,
+          "net": 897.16,
+          "cum": 897.16
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "ok",
+          "n": 7,
+          "net": 690.95,
+          "cum": 917.72
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "ok",
+          "n": 9,
+          "net": -146.41,
+          "cum": -51.68
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 5,
+          "net": 594.94,
+          "cum": 840.4
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "ok",
+          "n": 8,
+          "net": -127.41,
+          "cum": -109.15
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "desk": {
+        "n": 34,
+        "net": 717.84,
+        "cum": -6605.08
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": -228.45,
+          "cum": 622.57
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": 508.38,
+          "cum": 1405.54
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "ok",
+          "n": 9,
+          "net": -97.52,
+          "cum": 820.2
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "ok",
+          "n": 9,
+          "net": 36.15,
+          "cum": -15.53
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 4,
+          "net": 233.54,
+          "cum": 1073.94
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "ok",
+          "n": 6,
+          "net": 265.74,
+          "cum": 156.59
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "desk": {
+        "n": 22,
+        "net": 1626.62,
+        "cum": -4978.46
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": -46.76,
+          "cum": 575.81
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 1405.54
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "ok",
+          "n": 6,
+          "net": 488.9,
+          "cum": 1309.1
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "ok",
+          "n": 6,
+          "net": 282.61,
+          "cum": 267.08
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 4,
+          "net": 529.03,
+          "cum": 1602.97
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": 372.84,
+          "cum": 529.43
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "desk": {
+        "n": 37,
+        "net": -2030.59,
+        "cum": -7009.05
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 5,
+          "net": -244.15,
+          "cum": 331.66
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "ok",
+          "n": 2,
+          "net": -39.81,
+          "cum": 1365.73
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "ok",
+          "n": 10,
+          "net": -261.73,
+          "cum": 1047.37
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "ok",
+          "n": 11,
+          "net": -678.53,
+          "cum": -411.45
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": -294.45,
+          "cum": 1308.52
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "ok",
+          "n": 6,
+          "net": -511.92,
+          "cum": 17.51
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "desk": {
+        "n": 0,
+        "net": 0,
+        "cum": -7009.05
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 331.66
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 1365.73
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 1047.37
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": -411.45
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 1308.52
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 17.51
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "desk": {
+        "n": 0,
+        "net": 0,
+        "cum": -7009.05
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 331.66
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 1365.73
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 1047.37
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": -411.45
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 1308.52
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 17.51
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "desk": {
+        "n": 22,
+        "net": -1057.08,
+        "cum": -8066.13
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": -285.6,
+          "cum": 46.06
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": -172.57,
+          "cum": 1193.16
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "ok",
+          "n": 5,
+          "net": -114.81,
+          "cum": 932.56
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "ok",
+          "n": 6,
+          "net": -276.41,
+          "cum": -687.86
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 2,
+          "net": -211.75,
+          "cum": 1096.77
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": 4.06,
+          "cum": 21.57
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "desk": {
+        "n": 25,
+        "net": 118.27,
+        "cum": -7947.86
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": 277.03,
+          "cum": 323.09
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": -110.04,
+          "cum": 1083.12
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "ok",
+          "n": 8,
+          "net": -308.36,
+          "cum": 624.2
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "ok",
+          "n": 5,
+          "net": 376.36,
+          "cum": -311.5
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 4,
+          "net": -214.9,
+          "cum": 881.87
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "ok",
+          "n": 2,
+          "net": 98.18,
+          "cum": 119.75
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "desk": {
+        "n": 32,
+        "net": -470.46,
+        "cum": -8418.32
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": 208.82,
+          "cum": 531.91
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "ok",
+          "n": 6,
+          "net": -561.02,
+          "cum": 522.1
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "ok",
+          "n": 5,
+          "net": 267.09,
+          "cum": 891.29
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "ok",
+          "n": 9,
+          "net": -228.88,
+          "cum": -540.38
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "ok",
+          "n": 3,
+          "net": 288.1,
+          "cum": 1169.97
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "ok",
+          "n": 6,
+          "net": -444.57,
+          "cum": -324.82
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "desk": {
+        "n": 1,
+        "net": -104.18,
+        "cum": -8522.5
+      },
+      "accounts": {
+        "IX-JPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 531.91
+        },
+        "IX-EURUSD-SINGLE": {
+          "status": "ok",
+          "n": 1,
+          "net": -104.18,
+          "cum": 417.92
+        },
+        "IX-GBP-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 891.29
+        },
+        "IX-JPY-DOUBLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": -540.38
+        },
+        "IX-GBPUSD-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": 1169.97
+        },
+        "IX-AUDJPY-SINGLE": {
+          "status": "quiet",
+          "n": 0,
+          "net": 0,
+          "cum": -324.82
+        },
+        "M9-B-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -2819.15
+        },
+        "M9-C-CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 373.91
+        },
+        "M9-B-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -3170.82
+        },
+        "M9-C-D.CHERRY": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -729.07
+        },
+        "M9-L-Mix": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -196.03
+        },
+        "M9-P-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 90.12
+        },
+        "M9-S-B": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": -4710.93
+        },
+        "M9-Y-SINGLE": {
+          "status": "ended",
+          "n": 0,
+          "net": null,
+          "cum": 493.58
+        }
+      }
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "date": "2026-11-13",
+  "key": "IX-GBPUSD-SINGLE",
+  "trades": [
+    {
+      "i": 1,
+      "symbol": "GBPUSD",
+      "side": "long",
+      "net": -131.28,
+      "r": null
+    },
+    {
+      "i": 2,
+      "symbol": "GBPUSD",
+      "side": "long",
+      "net": -206.68,
+      "r": null
+    },
+    {
+      "i": 3,
+      "symbol": "GBPUSD",
+      "side": "short",
+      "net": 43.51,
+      "r": null
+    }
+  ]
+}

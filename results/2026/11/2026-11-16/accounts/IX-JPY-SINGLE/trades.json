@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "date": "2026-11-16",
+  "key": "IX-JPY-SINGLE",
+  "trades": [
+    {
+      "i": 1,
+      "symbol": "EURJPY",
+      "side": "short",
+      "net": 42.65,
+      "r": null
+    },
+    {
+      "i": 2,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": -188.63,
+      "r": null
+    },
+    {
+      "i": 3,
+      "symbol": "EURJPY",
+      "side": "long",
+      "net": -139.62,
+      "r": null
+    }
+  ]
+}
